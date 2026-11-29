@@ -389,8 +389,8 @@ msgstr ""
 #, sh-format
 msgid "Invalid option: ${option}\\nTry '${name} --help' for more information"
 msgstr ""
-"Ongeldige optie -- ‘${option}’\\nBekijk voor meer informatie de "
-"hulptekst met ‘${name} --help’"
+"Ongeldige optie: ${option}\\nBekijk voor meer informatie de hulptekst met "
+"‘${name} --help’"
 
 #: src/lib/kernel_reboot.sh:10
 #, sh-format
@@ -625,9 +625,7 @@ msgstr "Pakketten in cache:"
 msgid ""
 "Would you like to remove this old or uninstalled package from the cache now? "
 "[Y/n]"
-msgstr ""
-"Wil je dit oude of verwijderde pakket uit de cache verwijderen? "
-"[J/n]"
+msgstr "Wil je dit oude of verwijderde pakket uit de cache verwijderen? [J/n]"
 
 #: src/lib/packages_cache.sh:25
 #, sh-format
@@ -635,8 +633,7 @@ msgid ""
 "Would you like to remove these old and / or uninstalled packages from the "
 "cache now? [Y/n]"
 msgstr ""
-"Wil je deze oude en/of verwijderde pakketten uit de cache "
-"verwijderen? [J/n]"
+"Wil je deze oude en/of verwijderde pakketten uit de cache verwijderen? [J/n]"
 
 #: src/lib/packages_cache.sh:33 src/lib/packages_cache.sh:54
 #, sh-format
