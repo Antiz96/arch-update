@@ -375,7 +375,7 @@ msgstr ""
 "конфигурационном файле ${name}.conf; см. man-страницу ${name}.conf(5)."
 
 #: src/lib/invalid_option.sh:7
-#, fuzzy, sh-format
+#, sh-format
 msgid "Invalid option: ${option}\\nTry '${name} --help' for more information"
 msgstr ""
 "Неверная опция: ${option}\\nДля получения справки выполните «${name} --help»"
@@ -606,7 +606,7 @@ msgid "Cached Packages:"
 msgstr "Кэшированные пакеты:"
 
 #: src/lib/packages_cache.sh:23
-#, fuzzy, sh-format
+#, sh-format
 msgid ""
 "Would you like to remove this old or uninstalled package from the cache now? "
 "[Y/n]"
@@ -614,7 +614,7 @@ msgstr ""
 "Удалить этот старый или неустановленный пакет из кэша сейчас? [Y/n]"
 
 #: src/lib/packages_cache.sh:25
-#, fuzzy, sh-format
+#, sh-format
 msgid ""
 "Would you like to remove these old and / or uninstalled packages from the "
 "cache now? [Y/n]"
