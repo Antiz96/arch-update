@@ -4,19 +4,21 @@
 #
 # Translators:
 # AUTHOR <EMAIL@ADDRESS>, YEAR
+# SPDX-FileCopyrightText: 2026 Heimen Stoffels <vistausss@fastmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: Arch-Update 4.5.1\n"
 "Report-Msgid-Bugs-To: https://github.com/Antiz96/arch-update/issues\n"
 "POT-Creation-Date: 2024-03-17 16:22+0100\n"
-"PO-Revision-Date: 2026-09-17 10:12+0200\n"
+"PO-Revision-Date: 2026-11-29 10:39+0100\n"
 "Last-Translator: Heimen Stoffels <vistausss@fastmail.com>\n"
-"Language-Team: \n"
+"Language-Team: Dutch\n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Lokalize 26.08.3\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: src/lib/alhp_check.sh:14
 #, sh-format
@@ -384,10 +386,10 @@ msgstr ""
 "pagina ‘${name}.conf(5)’."
 
 #: src/lib/invalid_option.sh:7
-#, fuzzy, sh-format
+#, sh-format
 msgid "Invalid option: ${option}\\nTry '${name} --help' for more information"
 msgstr ""
-"${name}: ongeldige optie -- ‘${option}’\\nBekijk voor meer informatie de "
+"Ongeldige optie -- ‘${option}’\\nBekijk voor meer informatie de "
 "hulptekst met ‘${name} --help’"
 
 #: src/lib/kernel_reboot.sh:10
@@ -619,18 +621,22 @@ msgid "Cached Packages:"
 msgstr "Pakketten in cache:"
 
 #: src/lib/packages_cache.sh:23
-#, fuzzy, sh-format
+#, sh-format
 msgid ""
 "Would you like to remove this old or uninstalled package from the cache now? "
 "[Y/n]"
-msgstr "Wil je deze pakketten uit de cache verwijderen? [J/n]"
+msgstr ""
+"Wil je dit oude of verwijderde pakket uit de cache verwijderen? "
+"[J/n]"
 
 #: src/lib/packages_cache.sh:25
-#, fuzzy, sh-format
+#, sh-format
 msgid ""
 "Would you like to remove these old and / or uninstalled packages from the "
 "cache now? [Y/n]"
-msgstr "Wil je deze pakketten uit de cache verwijderen? [J/n]"
+msgstr ""
+"Wil je deze oude en/of verwijderde pakketten uit de cache "
+"verwijderen? [J/n]"
 
 #: src/lib/packages_cache.sh:33 src/lib/packages_cache.sh:54
 #, sh-format
@@ -773,7 +779,7 @@ msgstr ""
 #: src/lib/tray.sh:46
 #, sh-format
 msgid "Systray applet binary not found"
-msgstr ""
+msgstr "Het uitvoerbare systeemvakbestand is niet aangetroffen"
 
 #: src/lib/tray.sh:62
 #, sh-format
