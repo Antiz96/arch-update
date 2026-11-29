@@ -248,7 +248,8 @@ msgstr ""
 msgid ""
 "Before performing the update, it offers to display the latest Arch Linux "
 "news."
-msgstr "Перед выполнением обновления предлагает показать свежие новости Arch Linux."
+msgstr ""
+"Перед выполнением обновления предлагает показать свежие новости Arch Linux."
 
 #: src/lib/help.sh:13
 #, sh-format
@@ -278,8 +279,7 @@ msgstr ""
 "  -c, --check       Проверить наличие обновлений, изменить значок в трее и "
 "отправить уведомление рабочего стола с числом доступных обновлений (если "
 "появились новые по сравнению с последней проверкой). При необходимости "
-"укажите аргумент «--enable» для включения автоматической проверки "
-"обновлений."
+"укажите аргумент «--enable» для включения автоматической проверки обновлений."
 
 #: src/lib/help.sh:17
 #, sh-format
@@ -328,8 +328,8 @@ msgid ""
 "  --show-config     Display the '${name}.conf' configuration file currently "
 "used (if it exists)"
 msgstr ""
-"  --show-config     Показать используемый конфигурационный файл «${name}.conf» "
-"(если он существует)"
+"  --show-config     Показать используемый конфигурационный файл "
+"«${name}.conf» (если он существует)"
 
 #: src/lib/help.sh:24
 #, sh-format
@@ -404,8 +404,7 @@ msgstr "Перезагрузка через ${sec}...\\r"
 msgid ""
 "An error has occurred during the reboot process\\nThe reboot has been "
 "aborted\\n"
-msgstr ""
-"Во время перезагрузки произошла ошибка\\nПерезагрузка прервана\\n"
+msgstr "Во время перезагрузки произошла ошибка\\nПерезагрузка прервана\\n"
 
 #: src/lib/kernel_reboot.sh:38
 #, sh-format
@@ -434,8 +433,8 @@ msgid ""
 "your system"
 msgstr ""
 "Не удалось получить свежие новости Arch (ошибка HTTP или превышено время "
-"ожидания ответа)\\nПеред обновлением системы проверьте новости на "
-"https://archlinux.org"
+"ожидания ответа)\\nПеред обновлением системы проверьте новости на https://"
+"archlinux.org"
 
 #: src/lib/list_news.sh:23
 #, sh-format
@@ -610,16 +609,14 @@ msgstr "Кэшированные пакеты:"
 msgid ""
 "Would you like to remove this old or uninstalled package from the cache now? "
 "[Y/n]"
-msgstr ""
-"Удалить этот старый или неустановленный пакет из кэша сейчас? [Y/n]"
+msgstr "Удалить этот старый или неустановленный пакет из кэша сейчас? [Y/n]"
 
 #: src/lib/packages_cache.sh:25
 #, sh-format
 msgid ""
 "Would you like to remove these old and / or uninstalled packages from the "
 "cache now? [Y/n]"
-msgstr ""
-"Удалить эти старые и/или неустановленные пакеты из кэша сейчас? [Y/n]"
+msgstr "Удалить эти старые и/или неустановленные пакеты из кэша сейчас? [Y/n]"
 
 #: src/lib/packages_cache.sh:33 src/lib/packages_cache.sh:54
 #, sh-format
@@ -696,8 +693,8 @@ msgid ""
 "Select the service(s) to restart (e.g. 1 3 5), select 0 to restart them all "
 "or press \"enter\" to continue without restarting the service(s):"
 msgstr ""
-"Выберите службы для перезапуска (например, 1 3 5), введите 0 для "
-"перезапуска всех или нажмите «Enter», чтобы продолжить без перезапуска:"
+"Выберите службы для перезапуска (например, 1 3 5), введите 0 для перезапуска "
+"всех или нажмите «Enter», чтобы продолжить без перезапуска:"
 
 #: src/lib/restart_services.sh:48 src/lib/restart_services.sh:75
 #, sh-format
