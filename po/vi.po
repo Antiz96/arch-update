@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Arch-Update 4.5.1\n"
 "Report-Msgid-Bugs-To: https://github.com/Antiz96/arch-update/issues\n"
 "POT-Creation-Date: 2024-03-17 16:22+0100\n"
-"PO-Revision-Date: 2026-11-04 11:06+0700\n"
+"PO-Revision-Date: 2026-11-29 08:04+0700\n"
 "Last-Translator: imngkhang <nnguyenkhang14@gmail.com>\n"
 "Language-Team: \n"
 "Language: vi\n"
@@ -380,11 +380,11 @@ msgstr ""
 "${name}.conf, hãy xem trang man ${name}.conf(5)."
 
 #: src/lib/invalid_option.sh:7
-#, fuzzy, sh-format
+#, sh-format
 msgid "Invalid option: ${option}\\nTry '${name} --help' for more information"
 msgstr ""
-"${name}: tùy chọn không hợp lệ -- '${option}'\\nThử '${name} --help' để biết "
-"thêm thông tin"
+"Tùy chọn không hợp lệ: '${option}'\\nThử '${name} --help' để biết thêm thông "
+"tin"
 
 #: src/lib/kernel_reboot.sh:10
 #, sh-format
@@ -615,18 +615,21 @@ msgid "Cached Packages:"
 msgstr "Gói trong bộ nhớ đệm:"
 
 #: src/lib/packages_cache.sh:23
-#, fuzzy, sh-format
+#, sh-format
 msgid ""
 "Would you like to remove this old or uninstalled package from the cache now? "
 "[Y/n]"
-msgstr "Bạn có muốn xóa chúng khỏi bộ nhớ đệm ngay không? [Y/n]"
+msgstr ""
+"Bạn có muốn xóa gói cũ hoặc đã gỡ bỏ này khỏi bộ nhớ đệm ngay không? [Y/n]"
 
 #: src/lib/packages_cache.sh:25
-#, fuzzy, sh-format
+#, sh-format
 msgid ""
 "Would you like to remove these old and / or uninstalled packages from the "
 "cache now? [Y/n]"
-msgstr "Bạn có muốn xóa chúng khỏi bộ nhớ đệm ngay không? [Y/n]"
+msgstr ""
+"Bạn có muốn xóa các gói cũ hoặc đã gỡ bỏ này khỏi bộ nhớ đệm ngay không? [Y/"
+"n]"
 
 #: src/lib/packages_cache.sh:33 src/lib/packages_cache.sh:54
 #, sh-format
@@ -769,7 +772,7 @@ msgstr ""
 #: src/lib/tray.sh:46
 #, sh-format
 msgid "Systray applet binary not found"
-msgstr ""
+msgstr "Không tìm thấy tập tin nhị phân ứng dụng con khay hệ thống"
 
 #: src/lib/tray.sh:62
 #, sh-format
