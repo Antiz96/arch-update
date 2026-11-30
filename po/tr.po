@@ -388,7 +388,9 @@ msgstr ""
 #: src/lib/invalid_option.sh:7
 #, sh-format
 msgid "Invalid option: ${option}\\nTry '${name} --help' for more information"
-msgstr "Geçersiz seçenek: ${option}\\nDaha fazla bilgi için '${name} --help' komutunu deneyin"
+msgstr ""
+"Geçersiz seçenek: ${option}\\nDaha fazla bilgi için '${name} --help' "
+"komutunu deneyin"
 
 #: src/lib/kernel_reboot.sh:10
 #, sh-format
@@ -623,14 +625,17 @@ msgstr "Önbelleğe Alınmış Paketler:"
 msgid ""
 "Would you like to remove this old or uninstalled package from the cache now? "
 "[Y/n]"
-msgstr "Bu eski veya kaldırılmış paketi şimdi önbellekten silmek ister misiniz? [E/h]"
+msgstr ""
+"Bu eski veya kaldırılmış paketi şimdi önbellekten silmek ister misiniz? [E/h]"
 
 #: src/lib/packages_cache.sh:25
 #, sh-format
 msgid ""
 "Would you like to remove these old and / or uninstalled packages from the "
 "cache now? [Y/n]"
-msgstr "Bu eski ve/veya kaldırılmış paketleri şimdi önbellekten silmek ister misiniz? [E/h]"
+msgstr ""
+"Bu eski ve/veya kaldırılmış paketleri şimdi önbellekten silmek ister "
+"misiniz? [E/h]"
 
 #: src/lib/packages_cache.sh:33 src/lib/packages_cache.sh:54
 #, sh-format
