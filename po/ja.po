@@ -380,7 +380,9 @@ msgstr ""
 #: src/lib/invalid_option.sh:7
 #, sh-format
 msgid "Invalid option: ${option}\\nTry '${name} --help' for more information"
-msgstr "無効なオプションです (${option})\\n詳しくは '${name} --help' を実行してください"
+msgstr ""
+"無効なオプションです (${option})\\n詳しくは '${name} --help' を実行してくださ"
+"い"
 
 #: src/lib/kernel_reboot.sh:10
 #, sh-format
@@ -612,14 +614,18 @@ msgstr "キャッシュパッケージ:"
 msgid ""
 "Would you like to remove this old or uninstalled package from the cache now? "
 "[Y/n]"
-msgstr "今すぐキャッシュから古い/アンインストール済みのパッケージを削除しますか？ [Y/n]"
+msgstr ""
+"今すぐキャッシュから古い/アンインストール済みのパッケージを削除しますか？ [Y/"
+"n]"
 
 #: src/lib/packages_cache.sh:25
 #, sh-format
 msgid ""
 "Would you like to remove these old and / or uninstalled packages from the "
 "cache now? [Y/n]"
-msgstr "今すぐキャッシュから古い/アンインストール済みのパッケージを削除しますか？ [Y/n]"
+msgstr ""
+"今すぐキャッシュから古い/アンインストール済みのパッケージを削除しますか？ [Y/"
+"n]"
 
 #: src/lib/packages_cache.sh:33 src/lib/packages_cache.sh:54
 #, sh-format
