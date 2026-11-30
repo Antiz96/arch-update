@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: Arch-Update 4.5.1\n"
 "Report-Msgid-Bugs-To: https://github.com/Antiz96/arch-update/issues\n"
 "POT-Creation-Date: 2024-03-17 16:22+0100\n"
-"PO-Revision-Date: 2026-08-03 05:35+0300\n"
+"PO-Revision-Date: 2026-11-30 23:13+0300\n"
 "Last-Translator: ALi Avkaya <aliavkaya@gmail.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -386,11 +386,9 @@ msgstr ""
 "${name}.conf(5) kılavuz sayfasına bakın."
 
 #: src/lib/invalid_option.sh:7
-#, fuzzy, sh-format
+#, sh-format
 msgid "Invalid option: ${option}\\nTry '${name} --help' for more information"
-msgstr ""
-"${name}: geçersiz seçenek -- '${option}'\\nDaha fazla bilgi için '${name} --"
-"help' komutunu deneyin"
+msgstr "Geçersiz seçenek: ${option}\\nDaha fazla bilgi için '${name} --help' komutunu deneyin"
 
 #: src/lib/kernel_reboot.sh:10
 #, sh-format
@@ -621,18 +619,18 @@ msgid "Cached Packages:"
 msgstr "Önbelleğe Alınmış Paketler:"
 
 #: src/lib/packages_cache.sh:23
-#, fuzzy, sh-format
+#, sh-format
 msgid ""
 "Would you like to remove this old or uninstalled package from the cache now? "
 "[Y/n]"
-msgstr "Bu paketleri şimdi önbellekten silmek ister misiniz? [E/h]"
+msgstr "Bu eski veya kaldırılmış paketi şimdi önbellekten silmek ister misiniz? [E/h]"
 
 #: src/lib/packages_cache.sh:25
-#, fuzzy, sh-format
+#, sh-format
 msgid ""
 "Would you like to remove these old and / or uninstalled packages from the "
 "cache now? [Y/n]"
-msgstr "Bu paketleri şimdi önbellekten silmek ister misiniz? [E/h]"
+msgstr "Bu eski ve/veya kaldırılmış paketleri şimdi önbellekten silmek ister misiniz? [E/h]"
 
 #: src/lib/packages_cache.sh:33 src/lib/packages_cache.sh:54
 #, sh-format
@@ -778,7 +776,7 @@ msgstr ""
 #: src/lib/tray.sh:46
 #, sh-format
 msgid "Systray applet binary not found"
-msgstr ""
+msgstr "Sistem tepsisi uygulamasının çalıştırılabilir dosyası bulunamadı"
 
 #: src/lib/tray.sh:62
 #, sh-format
