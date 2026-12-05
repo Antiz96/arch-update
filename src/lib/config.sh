@@ -62,6 +62,10 @@ if [ -f "${config_file}" ]; then
 	# shellcheck disable=SC2034
 	uninstalled_packages_num=$(grep -E '^[[:space:]]*KeepUninstalledPackages[[:space:]]*=[[:space:]]*[0-9]+[[:space:]]*$' "${config_file}" 2> /dev/null | awk -F '=' '{print $2}' | tr -d '[:space:]')
 
+	# Check the "HideCachedPackagesList" option in arch-update.conf
+	# shellcheck disable=SC2034
+	hide_cached_packages_list=$(grep -Eq '^[[:space:]]*HideCachedPackagesList[[:space:]]*$' "${config_file}" 2> /dev/null && echo "true")
+
 	# Check the "DiffProg" option in arch-update.conf
 	# shellcheck disable=SC2034
 	diff_prog=$(grep -E '^[[:space:]]*DiffProg[[:space:]]*=[[:space:]]*[^[:space:]].*[[:space:]]*$' "${config_file}" 2> /dev/null | awk -F '=' '{print $2}' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//')

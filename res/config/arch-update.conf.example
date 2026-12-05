@@ -15,6 +15,7 @@
 #PrivilegeElevationCommand=sudo
 #KeepOldPackages=3
 #KeepUninstalledPackages=0
+#HideCachedPackagesList
 #DiffProg=$DIFFPROG
 #ShowTrayWhenRelevant
 #TrayUpdatesPerPage=0
