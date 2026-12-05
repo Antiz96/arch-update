@@ -61,6 +61,9 @@ Options are case sensitive, so capital letters have to be respected.
 *KeepUninstalledPackages=[Num]*
 	Number of uninstalled packages versions to keep in pacman's cache. Defaults to 0.
 
+*CompactCacheOutput*
+	Show the number of old and uninstalled cached packages instead of listing every package file name.
+
 *DiffProg=[Editor]*
 	Editor to use to visualize / edit differences during the pacnew files processing. Defaults to the `$DIFFPROG` environment variable's value (or `vimdiff` if `$DIFFPROG` isn't set).
 
