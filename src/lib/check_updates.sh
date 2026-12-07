@@ -48,7 +48,7 @@ if [ -n "${flatpak_support}" ]; then
 		warning_msg "$(eval_gettext "Unable to retrieve Flatpak packages updates (request timeout)\n")"
 		flatpak_packages_timeout="true"
 	else
-		mapfile -t flatpak_mask < <(flatpak mask | tr -d ' ')
+		mapfile -t flatpak_mask < <({ flatpak mask; flatpak mask --user; } | tr -d ' ')
 
 		if [ "${#flatpak_mask[@]}" -gt 0 ]; then
 			mapfile -t flatpak_packages < <(flatpak remote-ls --updates --cached --columns=application,version | tr -s '\t' ' ')
