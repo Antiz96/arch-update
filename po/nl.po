@@ -150,7 +150,7 @@ msgstr "Wil je deze ongebruikte Flatpak-pakketten verwijderen? [j/N]"
 
 #: src/lib/flatpak_unused_packages.sh:21 src/lib/full_upgrade.sh:19
 #: src/lib/kernel_reboot.sh:15 src/lib/list_packages.sh:83
-#: src/lib/orphan_packages.sh:21 src/lib/packages_cache.sh:30
+#: src/lib/orphan_packages.sh:21 src/lib/packages_cache.sh:41
 #: src/lib/pacnew_files.sh:21
 #, sh-format
 msgid "Y"
@@ -158,7 +158,7 @@ msgstr "J"
 
 #: src/lib/flatpak_unused_packages.sh:21 src/lib/full_upgrade.sh:19
 #: src/lib/kernel_reboot.sh:15 src/lib/list_packages.sh:83
-#: src/lib/orphan_packages.sh:21 src/lib/packages_cache.sh:30
+#: src/lib/orphan_packages.sh:21 src/lib/packages_cache.sh:41
 #: src/lib/pacnew_files.sh:21
 #, sh-format
 msgid "y"
@@ -170,8 +170,8 @@ msgid "Removing Flatpak Unused Packages..."
 msgstr "Bezig met verwijderen van ongebruikte Flatpak-pakketten…"
 
 #: src/lib/flatpak_unused_packages.sh:27 src/lib/orphan_packages.sh:28
-#: src/lib/packages_cache.sh:38 src/lib/packages_cache.sh:48
-#: src/lib/packages_cache.sh:58 src/lib/packages_cache.sh:67
+#: src/lib/packages_cache.sh:49 src/lib/packages_cache.sh:59
+#: src/lib/packages_cache.sh:69 src/lib/packages_cache.sh:78
 #, sh-format
 msgid ""
 "An error has occurred during the removal process\\nThe removal has been "
@@ -186,7 +186,7 @@ msgid "The removal has been applied\\n"
 msgstr "De pakketten zijn verwijderd\\n"
 
 #: src/lib/flatpak_unused_packages.sh:35 src/lib/orphan_packages.sh:37
-#: src/lib/packages_cache.sh:75
+#: src/lib/packages_cache.sh:86
 #, sh-format
 msgid "The removal hasn't been applied\\n"
 msgstr "De pakketten zijn niet verwijderd\\n"
@@ -622,12 +622,22 @@ msgstr "Pakketten in cache:"
 
 #: src/lib/packages_cache.sh:23
 #, sh-format
+msgid "There's an old or uninstalled cached package\\n"
+msgstr "Er staat een oud of verwijderd pakket in de cache\\n"
+
+#: src/lib/packages_cache.sh:28
+#, sh-format
 msgid ""
 "Would you like to remove this old or uninstalled package from the cache now? "
 "[Y/n]"
 msgstr "Wil je dit oude of verwijderde pakket uit de cache verwijderen? [J/n]"
 
-#: src/lib/packages_cache.sh:25
+#: src/lib/packages_cache.sh:31
+#, sh-format
+msgid "There are old and / or uninstalled cached packages\\n"
+msgstr "Er staan oude of verwijderde pakketten in de cache\\n"
+
+#: src/lib/packages_cache.sh:36
 #, sh-format
 msgid ""
 "Would you like to remove these old and / or uninstalled packages from the "
@@ -635,17 +645,17 @@ msgid ""
 msgstr ""
 "Wil je deze oude en/of verwijderde pakketten uit de cache verwijderen? [J/n]"
 
-#: src/lib/packages_cache.sh:33 src/lib/packages_cache.sh:54
+#: src/lib/packages_cache.sh:44 src/lib/packages_cache.sh:65
 #, sh-format
 msgid "Removing old cached packages..."
 msgstr "Bezig met verwijderen van oude pakketten uit cache…"
 
-#: src/lib/packages_cache.sh:44 src/lib/packages_cache.sh:63
+#: src/lib/packages_cache.sh:55 src/lib/packages_cache.sh:74
 #, sh-format
 msgid "Removing uninstalled cached packages..."
 msgstr "Bezig met verwijderen van verwijderde pakketten uit cache…"
 
-#: src/lib/packages_cache.sh:79
+#: src/lib/packages_cache.sh:90
 #, sh-format
 msgid "No old or uninstalled cached package found\\n"
 msgstr "Er is geen oud of verwijderd pakket aangetroffen in de cache\\n"
