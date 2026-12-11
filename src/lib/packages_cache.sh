@@ -16,20 +16,20 @@ pacman_cache_total=$(printf '%s\n' "${pacman_cache_list}" | grep -c .)
 
 if [ "${pacman_cache_total}" -gt 0 ]; then
 
-	main_msg "$(eval_gettext "Cached Packages:")"
-
 	if [ "${pacman_cache_total}" -eq 1 ]; then
 		if [ -n "${hide_cached_packages_list}" ]; then
-			info_msg "$(eval_gettext "There's an old or uninstalled cached package\n")"
+			main_msg "$(eval_gettext "Cached Packages:\nThere's an old or uninstalled cached package\n")"
 		else
+			main_msg "$(eval_gettext "Cached Packages:")"
 			echo -e "${pacman_cache_list}\n"
 		fi
 
 		ask_msg "$(eval_gettext "Would you like to remove this old or uninstalled package from the cache now? [Y/n]")"
 	else
 		if [ -n "${hide_cached_packages_list}" ]; then
-			info_msg "$(eval_gettext "There are old and / or uninstalled cached packages\n")"
+			main_msg "$(eval_gettext "Cached Packages:\nThere are old and / or uninstalled cached packages\n")"
 		else
+			main_msg "$(eval_gettext "Cached Packages:")"
 			echo -e "${pacman_cache_list}\n"
 		fi
 

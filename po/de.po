@@ -618,17 +618,19 @@ msgstr "Lösche verwaiste Pakete...\\n"
 msgid "No orphan package found\\n"
 msgstr "Keine verwaisten Pakete gefunden\\n"
 
-#: src/lib/packages_cache.sh:19
+#: src/lib/packages_cache.sh:21
+#, sh-format
+msgid "Cached Packages:\\nThere's an old or uninstalled cached package\\n"
+msgstr ""
+"Zwischengespeicherte Pakete:\\nEs gibt ein altes oder deinstalliertes "
+"Paket\\n"
+
+#: src/lib/packages_cache.sh:23 src/lib/packages_cache.sh:32
 #, sh-format
 msgid "Cached Packages:"
 msgstr "Zwischengespeicherte Pakete:"
 
-#: src/lib/packages_cache.sh:23
-#, sh-format
-msgid "There's an old or uninstalled cached package\\n"
-msgstr "Es gibt ein altes oder deinstalliertes Paket\\n"
-
-#: src/lib/packages_cache.sh:28
+#: src/lib/packages_cache.sh:27
 #, sh-format
 msgid ""
 "Would you like to remove this old or uninstalled package from the cache now? "
@@ -637,10 +639,13 @@ msgstr ""
 "Soll dieses alte oder deinstallierte Paket jetzt aus dem Cache entfernt "
 "werden? [J/n]"
 
-#: src/lib/packages_cache.sh:31
+#: src/lib/packages_cache.sh:30
 #, sh-format
-msgid "There are old and / or uninstalled cached packages\\n"
-msgstr "Es gibt alte und / oder deinstallierte Pakete\\n"
+msgid ""
+"Cached Packages:\\nThere are old and / or uninstalled cached packages\\n"
+msgstr ""
+"Zwischengespeicherte Pakete:\\nEs gibt alte und / oder deinstallierte "
+"Pakete\\n"
 
 #: src/lib/packages_cache.sh:36
 #, sh-format

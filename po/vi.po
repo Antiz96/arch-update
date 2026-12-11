@@ -609,17 +609,19 @@ msgstr "Đang gỡ các gói mồ côi...\\n"
 msgid "No orphan package found\\n"
 msgstr "Không tìm thấy gói mồ côi nào\\n"
 
-#: src/lib/packages_cache.sh:19
+#: src/lib/packages_cache.sh:21
+#, sh-format
+msgid "Cached Packages:\\nThere's an old or uninstalled cached package\\n"
+msgstr ""
+"Gói trong bộ nhớ đệm:\\nCó một gói cũ hoặc chưa cài đặt nằm trong bộ nhớ "
+"đệm\\n"
+
+#: src/lib/packages_cache.sh:23 src/lib/packages_cache.sh:32
 #, sh-format
 msgid "Cached Packages:"
 msgstr "Gói trong bộ nhớ đệm:"
 
-#: src/lib/packages_cache.sh:23
-#, sh-format
-msgid "There's an old or uninstalled cached package\\n"
-msgstr "Có một gói cũ hoặc chưa cài đặt nằm trong bộ nhớ đệm\\n"
-
-#: src/lib/packages_cache.sh:28
+#: src/lib/packages_cache.sh:27
 #, sh-format
 msgid ""
 "Would you like to remove this old or uninstalled package from the cache now? "
@@ -627,10 +629,13 @@ msgid ""
 msgstr ""
 "Bạn có muốn xóa gói cũ hoặc đã gỡ bỏ này khỏi bộ nhớ đệm ngay không? [Y/n]"
 
-#: src/lib/packages_cache.sh:31
+#: src/lib/packages_cache.sh:30
 #, sh-format
-msgid "There are old and / or uninstalled cached packages\\n"
-msgstr "Có các gói cũ và / hoặc chưa cài đặt nằm trong bộ nhớ đệm\\n"
+msgid ""
+"Cached Packages:\\nThere are old and / or uninstalled cached packages\\n"
+msgstr ""
+"Gói trong bộ nhớ đệm:\\nCó các gói cũ và / hoặc chưa cài đặt nằm trong bộ "
+"nhớ đệm\\n"
 
 #: src/lib/packages_cache.sh:36
 #, sh-format

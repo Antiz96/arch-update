@@ -604,17 +604,19 @@ msgstr "孤立パッケージを削除中...\\n"
 msgid "No orphan package found\\n"
 msgstr "孤立パッケージはありません\\n"
 
-#: src/lib/packages_cache.sh:19
+#: src/lib/packages_cache.sh:21
+#, sh-format
+msgid "Cached Packages:\\nThere's an old or uninstalled cached package\\n"
+msgstr ""
+"キャッシュパッケージ:\\n古い、またはアンインストール済みのキャッシュパッケー"
+"ジがあります\\n"
+
+#: src/lib/packages_cache.sh:23 src/lib/packages_cache.sh:32
 #, sh-format
 msgid "Cached Packages:"
 msgstr "キャッシュパッケージ:"
 
-#: src/lib/packages_cache.sh:23
-#, sh-format
-msgid "There's an old or uninstalled cached package\\n"
-msgstr "古い、またはアンインストール済みのキャッシュパッケージがあります\\n"
-
-#: src/lib/packages_cache.sh:28
+#: src/lib/packages_cache.sh:27
 #, sh-format
 msgid ""
 "Would you like to remove this old or uninstalled package from the cache now? "
@@ -623,11 +625,13 @@ msgstr ""
 "今すぐキャッシュから古い/アンインストール済みのパッケージを削除しますか？ [Y/"
 "n]"
 
-#: src/lib/packages_cache.sh:31
+#: src/lib/packages_cache.sh:30
 #, sh-format
-msgid "There are old and / or uninstalled cached packages\\n"
+msgid ""
+"Cached Packages:\\nThere are old and / or uninstalled cached packages\\n"
 msgstr ""
-"古い、またはアンインストール済みのキャッシュパッケージが複数あります\\n"
+"キャッシュパッケージ:\\n古い、またはアンインストール済みのキャッシュパッケー"
+"ジが複数あります\\n"
 
 #: src/lib/packages_cache.sh:36
 #, sh-format

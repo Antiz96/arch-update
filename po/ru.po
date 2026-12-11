@@ -599,27 +599,30 @@ msgstr "Удаление осиротевших пакетов...\\n"
 msgid "No orphan package found\\n"
 msgstr "Осиротевших пакетов не найдено\\n"
 
-#: src/lib/packages_cache.sh:19
+#: src/lib/packages_cache.sh:21
+#, sh-format
+msgid "Cached Packages:\\nThere's an old or uninstalled cached package\\n"
+msgstr ""
+"Кэшированные пакеты:\\nЕсть старый или неустановленный кэшированный пакет\\n"
+
+#: src/lib/packages_cache.sh:23 src/lib/packages_cache.sh:32
 #, sh-format
 msgid "Cached Packages:"
 msgstr "Кэшированные пакеты:"
 
-#: src/lib/packages_cache.sh:23
-#, sh-format
-msgid "There's an old or uninstalled cached package\\n"
-msgstr "Есть старый или неустановленный кэшированный пакет\\n"
-
-#: src/lib/packages_cache.sh:28
+#: src/lib/packages_cache.sh:27
 #, sh-format
 msgid ""
 "Would you like to remove this old or uninstalled package from the cache now? "
 "[Y/n]"
 msgstr "Удалить этот старый или неустановленный пакет из кэша сейчас? [Y/n]"
 
-#: src/lib/packages_cache.sh:31
+#: src/lib/packages_cache.sh:30
 #, sh-format
-msgid "There are old and / or uninstalled cached packages\\n"
-msgstr "Есть старые и/или неустановленные пакеты в кэше\\n"
+msgid ""
+"Cached Packages:\\nThere are old and / or uninstalled cached packages\\n"
+msgstr ""
+"Кэшированные пакеты:\\nЕсть старые и/или неустановленные пакеты в кэше\\n"
 
 #: src/lib/packages_cache.sh:36
 #, sh-format
