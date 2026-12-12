@@ -2,6 +2,43 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v4.6.0](https://github.com/Antiz96/arch-update/releases/tag/v4.6.0) - 2026-12-12
+
+### Features
+
+- *(cache)* Add the new `HideCachedPackagesList` option ([#890](https://github.com/Antiz96/arch-update/pull/890)) - ([88054f8](https://github.com/Antiz96/arch-update/commit/88054f8000bb3a04105e2b0819f78ef9756984d0)) by @deeadly137
+
+### Fixes
+
+- *(flatpak)* Honor masks from the user installation ([#894](https://github.com/Antiz96/arch-update/pull/894)) - ([8959172](https://github.com/Antiz96/arch-update/commit/89591722824e4a359832e24d2487303264ac0d92)) by @nichu42
+- *(msg)* Slight user output refinement ([#874](https://github.com/Antiz96/arch-update/pull/874)) - ([3c2ac69](https://github.com/Antiz96/arch-update/commit/3c2ac69ad83cc9d88376c99df6298bc35a826d8b)) by @Antiz96
+- Restore coherent formatting for the cached packages user facing message ([#901](https://github.com/Antiz96/arch-update/pull/901)) - ([82c8a29](https://github.com/Antiz96/arch-update/commit/82c8a2983b890c717d04a40a3c1073ddff9a1e27)) by @Antiz96
+
+### Styling
+
+- *(cache)* Slight refactor of the cached packages messages handling ([#895](https://github.com/Antiz96/arch-update/pull/895)) - ([8d41642](https://github.com/Antiz96/arch-update/commit/8d41642029a85c60830665fee6aa78a22632d0d5)) by @Antiz96
+
+### Miscellaneous
+
+- *(deps)* Update Rust crate tokio to 1.54.2 ([#902](https://github.com/Antiz96/arch-update/pull/902)) - ([287c447](https://github.com/Antiz96/arch-update/commit/287c4474a009eadddc2053ff07fc143053de4517)) by @renovate[bot]
+- *(deps)* Update Rust crate ksni to 0.3.9 ([#900](https://github.com/Antiz96/arch-update/pull/900)) - ([e537522](https://github.com/Antiz96/arch-update/commit/e5375229b43444b70b7867b00adea4a5e683648d)) by @renovate[bot]
+- *(deps)* Update Rust crate env_logger to 0.11.13 ([#898](https://github.com/Antiz96/arch-update/pull/898)) - ([051aa7a](https://github.com/Antiz96/arch-update/commit/051aa7a8463053ef9f2ae6aea288f459735abd70)) by @renovate[bot]
+- *(deps)* Update Rust crate serde to 1.0.230 ([#897](https://github.com/Antiz96/arch-update/pull/897)) - ([9e4d60f](https://github.com/Antiz96/arch-update/commit/9e4d60fafb2472ea880bab2de662bebdc6bf6918)) by @renovate[bot]
+- *(deps)* Lock file maintenance ([#892](https://github.com/Antiz96/arch-update/pull/892)) - ([5bc5099](https://github.com/Antiz96/arch-update/commit/5bc509986edf032cd8251cf2148dc8712c67667f)) by @renovate[bot]
+- *(deps)* Update Rust crate serde_json to 1.0.157 ([#891](https://github.com/Antiz96/arch-update/pull/891)) - ([2a60f6d](https://github.com/Antiz96/arch-update/commit/2a60f6d3e867e4853a3cfee8ef815d44fcb20c2a)) by @renovate[bot]
+- *(deps)* Lock file maintenance ([#886](https://github.com/Antiz96/arch-update/pull/886)) - ([afe83b4](https://github.com/Antiz96/arch-update/commit/afe83b416950fcb4ebccda4cb300d84548c26c25)) by @renovate[bot]
+- *(deps)* Update Rust crate gettext-rs to 0.9.0 ([#882](https://github.com/Antiz96/arch-update/pull/882)) - ([626d60b](https://github.com/Antiz96/arch-update/commit/626d60b977e79cdb6722305f713be517b65c7861)) by @renovate[bot]
+- *(i18n)* Update translation files ([#896](https://github.com/Antiz96/arch-update/pull/896)) - ([5ef7894](https://github.com/Antiz96/arch-update/commit/5ef789456a41a0fc8e742b7a01ca7ca011fc5eed)) by @Antiz96
+- *(i18n)* Update Turkish localization ([#888](https://github.com/Antiz96/arch-update/pull/888)) - ([b204305](https://github.com/Antiz96/arch-update/commit/b2043053594c2f25c0da7ea15effc8df16f665cd)) by @ALiAvkaya
+- *(i18n)* Update Japanese translation ([#887](https://github.com/Antiz96/arch-update/pull/887)) - ([16f956d](https://github.com/Antiz96/arch-update/commit/16f956d8097359502acb78af86c2d560f8138c0d)) by @MintJapan
+- *(i18n)* Update Dutch translation ([#881](https://github.com/Antiz96/arch-update/pull/881)) - ([b3600ac](https://github.com/Antiz96/arch-update/commit/b3600ac7ae3daf6bc0e0dc90e31826bbffe15c0d)) by @Vistaus
+- *(i18n)* Update Vietnamese translation ([#880](https://github.com/Antiz96/arch-update/pull/880)) - ([0e9eded](https://github.com/Antiz96/arch-update/commit/0e9eded5837be4feebeb305c5a54f7441b2d9f8a)) by @imngkhang
+- *(i18n)* Update German translation ([#879](https://github.com/Antiz96/arch-update/pull/879)) - ([7bd4588](https://github.com/Antiz96/arch-update/commit/7bd4588d1efbdcfe92933f07871f0fc20a3e8c90)) by @DeN-AlB
+- *(i18n)* Update Russian translation ([#878](https://github.com/Antiz96/arch-update/pull/878)) - ([571235f](https://github.com/Antiz96/arch-update/commit/571235fe9dba40c37a16a261dcf300f3eb789b9b)) by @DrWeb56
+- *(i18n)* Update Swedish translation ([#876](https://github.com/Antiz96/arch-update/pull/876)) - ([ded79b3](https://github.com/Antiz96/arch-update/commit/ded79b370861f44e26b6ca549ea4abfc723161b0)) by @bittin
+- *(i18n)* Update French translation file ([#877](https://github.com/Antiz96/arch-update/pull/877)) - ([b1444c9](https://github.com/Antiz96/arch-update/commit/b1444c9f4b949776a372a4c714f9175134a3a095)) by @Antiz96
+- *(i18n)* Update translation files ([#875](https://github.com/Antiz96/arch-update/pull/875)) - ([8482cfb](https://github.com/Antiz96/arch-update/commit/8482cfb6c2754595f944bc53a9abf3d94376bd34)) by @Antiz96
+
 ## [v4.5.1](https://github.com/Antiz96/arch-update/releases/tag/v4.5.1) - 2026-11-27
 
 ### Fixes

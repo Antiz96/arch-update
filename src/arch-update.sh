@@ -7,7 +7,7 @@
 # General variables
 name="arch-update"
 _name="Arch-Update"
-version="4.5.1"
+version="4.6.0"
 option="${1}"
 
 # Define the directory containing libraries
