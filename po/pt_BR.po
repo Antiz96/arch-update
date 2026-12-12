@@ -619,27 +619,28 @@ msgstr "Removendo Pacotes órfãos...\\n"
 msgid "No orphan package found\\n"
 msgstr "Nenhum pacote órfão encontrado\\n"
 
-#: src/lib/packages_cache.sh:19
+#: src/lib/packages_cache.sh:21
+#, sh-format
+msgid "Cached Packages:\\nThere's an old or uninstalled cached package\\n"
+msgstr "Pacotes em Cache:\\nHá um pacote em cache antigo ou desinstalado\\n"
+
+#: src/lib/packages_cache.sh:23 src/lib/packages_cache.sh:32
 #, sh-format
 msgid "Cached Packages:"
 msgstr "Pacotes em Cache:"
 
-#: src/lib/packages_cache.sh:23
-#, sh-format
-msgid "There's an old or uninstalled cached package\\n"
-msgstr "Há um pacote em cache antigo ou desinstalado\\n"
-
-#: src/lib/packages_cache.sh:28
+#: src/lib/packages_cache.sh:27
 #, fuzzy, sh-format
 msgid ""
 "Would you like to remove this old or uninstalled package from the cache now? "
 "[Y/n]"
 msgstr "Gostaria de removê-los do cache agora? [S/n]"
 
-#: src/lib/packages_cache.sh:31
+#: src/lib/packages_cache.sh:30
 #, sh-format
-msgid "There are old and / or uninstalled cached packages\\n"
-msgstr "Há pacotes em cache antigos e/ou desinstalados\\n"
+msgid ""
+"Cached Packages:\\nThere are old and / or uninstalled cached packages\\n"
+msgstr "Pacotes em Cache:\\nHá pacotes em cache antigos e/ou desinstalados\\n"
 
 #: src/lib/packages_cache.sh:36
 #, fuzzy, sh-format

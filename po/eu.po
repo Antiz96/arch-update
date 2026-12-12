@@ -617,27 +617,30 @@ msgstr "Pakete umezurtzak kentzen...\\n"
 msgid "No orphan package found\\n"
 msgstr "Ez da pakete umezurtzik aurkitu\\n"
 
-#: src/lib/packages_cache.sh:19
+#: src/lib/packages_cache.sh:21
+#, sh-format
+msgid "Cached Packages:\\nThere's an old or uninstalled cached package\\n"
+msgstr ""
+"Cacheko paketeak:\\nInstalatu gabeko edo cacheko pakete zahar bat dago\\n"
+
+#: src/lib/packages_cache.sh:23 src/lib/packages_cache.sh:32
 #, sh-format
 msgid "Cached Packages:"
 msgstr "Cacheko paketeak:"
 
-#: src/lib/packages_cache.sh:23
-#, sh-format
-msgid "There's an old or uninstalled cached package\\n"
-msgstr "Instalatu gabeko edo cacheko pakete zahar bat dago\\n"
-
-#: src/lib/packages_cache.sh:28
+#: src/lib/packages_cache.sh:27
 #, fuzzy, sh-format
 msgid ""
 "Would you like to remove this old or uninstalled package from the cache now? "
 "[Y/n]"
 msgstr "Cachetik orain kendu nahi dituzu? [B/e]"
 
-#: src/lib/packages_cache.sh:31
+#: src/lib/packages_cache.sh:30
 #, sh-format
-msgid "There are old and / or uninstalled cached packages\\n"
-msgstr "Instalatu gabeko edo cacheko pakete zaharrak daude\\n"
+msgid ""
+"Cached Packages:\\nThere are old and / or uninstalled cached packages\\n"
+msgstr ""
+"Cacheko paketeak:\\nInstalatu gabeko edo cacheko pakete zaharrak daude\\n"
 
 #: src/lib/packages_cache.sh:36
 #, fuzzy, sh-format

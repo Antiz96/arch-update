@@ -615,17 +615,19 @@ msgstr "Yetim Paketler Kaldırılıyor...\\n"
 msgid "No orphan package found\\n"
 msgstr "Yetim paket bulunamadı\\n"
 
-#: src/lib/packages_cache.sh:19
+#: src/lib/packages_cache.sh:21
+#, sh-format
+msgid "Cached Packages:\\nThere's an old or uninstalled cached package\\n"
+msgstr ""
+"Önbelleğe Alınmış Paketler:\\nÖnbellekte eski veya kaldırılmış bir paket "
+"var\\n"
+
+#: src/lib/packages_cache.sh:23 src/lib/packages_cache.sh:32
 #, sh-format
 msgid "Cached Packages:"
 msgstr "Önbelleğe Alınmış Paketler:"
 
-#: src/lib/packages_cache.sh:23
-#, sh-format
-msgid "There's an old or uninstalled cached package\\n"
-msgstr "Önbellekte eski veya kaldırılmış bir paket var\\n"
-
-#: src/lib/packages_cache.sh:28
+#: src/lib/packages_cache.sh:27
 #, sh-format
 msgid ""
 "Would you like to remove this old or uninstalled package from the cache now? "
@@ -633,10 +635,13 @@ msgid ""
 msgstr ""
 "Bu eski veya kaldırılmış paketi şimdi önbellekten silmek ister misiniz? [E/h]"
 
-#: src/lib/packages_cache.sh:31
+#: src/lib/packages_cache.sh:30
 #, sh-format
-msgid "There are old and / or uninstalled cached packages\\n"
-msgstr "Önbellekte eski ve/veya kaldırılmış paketler var\\n"
+msgid ""
+"Cached Packages:\\nThere are old and / or uninstalled cached packages\\n"
+msgstr ""
+"Önbelleğe Alınmış Paketler:\\nÖnbellekte eski ve/veya kaldırılmış paketler "
+"var\\n"
 
 #: src/lib/packages_cache.sh:36
 #, sh-format

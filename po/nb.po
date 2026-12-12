@@ -611,27 +611,32 @@ msgstr "Fjerner foreldreløse pakker …\\n"
 msgid "No orphan package found\\n"
 msgstr "Ingen foreldreløse pakker er funnet\\n"
 
-#: src/lib/packages_cache.sh:19
+#: src/lib/packages_cache.sh:21
+#, sh-format
+msgid "Cached Packages:\\nThere's an old or uninstalled cached package\\n"
+msgstr ""
+"Mellomlagrede pakker:\\nDet finnes gamle eller uinstallerte mellomlagrede "
+"pakker\\n"
+
+#: src/lib/packages_cache.sh:23 src/lib/packages_cache.sh:32
 #, sh-format
 msgid "Cached Packages:"
 msgstr "Mellomlagrede pakker:"
 
-#: src/lib/packages_cache.sh:23
-#, sh-format
-msgid "There's an old or uninstalled cached package\\n"
-msgstr "Det finnes gamle eller uinstallerte mellomlagrede pakker\\n"
-
-#: src/lib/packages_cache.sh:28
+#: src/lib/packages_cache.sh:27
 #, fuzzy, sh-format
 msgid ""
 "Would you like to remove this old or uninstalled package from the cache now? "
 "[Y/n]"
 msgstr "Vil du fjerne dem fra mellomlageret nå? [ J/n ]"
 
-#: src/lib/packages_cache.sh:31
+#: src/lib/packages_cache.sh:30
 #, sh-format
-msgid "There are old and / or uninstalled cached packages\\n"
-msgstr "Det finnes gamle og / eller uinstallerte mellomlagrede pakker\\n"
+msgid ""
+"Cached Packages:\\nThere are old and / or uninstalled cached packages\\n"
+msgstr ""
+"Mellomlagrede pakker:\\nDet finnes gamle og / eller uinstallerte "
+"mellomlagrede pakker\\n"
 
 #: src/lib/packages_cache.sh:36
 #, fuzzy, sh-format
