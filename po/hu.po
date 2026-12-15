@@ -54,7 +54,7 @@ msgstr ""
 #, sh-format
 msgid "Unable to retrieve Flatpak packages updates (request timeout)\\n"
 msgstr ""
-"Nem sikerült letölteni a Flatpak-csomagok frissítéseit (kérés időtúllépés)n"
+"Nem sikerült letölteni a Flatpak-csomagok frissítéseit (kérés időtúllépés)\\n"
 
 #: src/lib/common.sh:96
 #, sh-format
@@ -161,7 +161,7 @@ msgstr "I"
 #: src/lib/pacnew_files.sh:21
 #, sh-format
 msgid "y"
-msgstr "I"
+msgstr "i"
 
 #: src/lib/flatpak_unused_packages.sh:23
 #, sh-format
