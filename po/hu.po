@@ -232,7 +232,7 @@ msgstr "  -d, --devel       Megjeleníti az AUR fejlesztői-csomagok frissítés
 #: src/lib/help.sh:19
 #, sh-format
 msgid "  -n, --news [Num]  Display latest Arch news, you can optionally specify the number of Arch news to display with '--news [Num]' (e.g. '--news 10')"
-msgstr "  -n, --news [Num]  Legfrissebb Arch hírek megjelenítése. Opcionálisan megadhatja a megjelenítendő Arch hírek számát a '--news [Num]' paranccsal (pl. '--news 10')."
+msgstr "  -n, --news [Num]  Legfrissebb Arch hírek megjelenítése. Opcionálisan megadhatja a megjelenítendő Arch hírek számát a '--news [Num]' paranccsal (pl. '--news 10')"
 
 #: src/lib/help.sh:20
 #, sh-format
@@ -352,7 +352,7 @@ msgstr "Válassza ki az olvasni kívánt híreket (pl. 1 3 5), Válassza a 0 leh
 #: src/lib/list_news.sh:57
 #, sh-format
 msgid "Select the news to read (e.g. 1 3 5), select 0 to read them all or press \"enter\" to proceed with update:"
-msgstr "Válassza ki az olvasni kívánt híreket (pl. 1 3 5), válassza a 0 lehetőséget az összes elolvasásához, vagy nyomja meg az \"Enter\" gombot a frissítés folytatásához:"
+msgstr "Válassza ki az olvasni kívánt híreket (pl. 1 3 5), válassza a 0 lehetőséget az összes elolvasásához, vagy nyomja meg az \"enter\" gombot a frissítés folytatásához:"
 
 #: src/lib/list_news.sh:85 src/lib/restart_services.sh:39
 #, sh-format
@@ -562,7 +562,7 @@ msgstr "Szolgáltatások:\\nA következő szolgáltatások frissítés utáni ú
 #: src/lib/restart_services.sh:26
 #, sh-format
 msgid "Select the service(s) to restart (e.g. 1 3 5), select 0 to restart them all or press \"enter\" to continue without restarting the service(s):"
-msgstr "Válassza ki az újraindítandó szolgáltatás(okat) (pl. 1 3 5), válassza a 0-t az összes újraindításához, vagy nyomja meg az \"enter” gombot a szolgáltatás(ok) újraindítása nélküli folytatáshoz:"
+msgstr "Válassza ki az újraindítandó szolgáltatás(okat) (pl. 1 3 5), válassza a 0-t az összes újraindításához, vagy nyomja meg az \"enter\” gombot a szolgáltatás(ok) újraindítása nélküli folytatáshoz:"
 
 #: src/lib/restart_services.sh:48 src/lib/restart_services.sh:75
 #, sh-format
@@ -714,7 +714,7 @@ msgstr "Következő ellenőrzés {next_check}"
 
 #: src/tray/src/tray.rs:250
 msgid "Run Arch-Update"
-msgstr "Arch-Frissítő futtatása"
+msgstr "Arch-Update futtatása"
 
 #: src/tray/src/tray.rs:258
 msgid "Check for updates"
