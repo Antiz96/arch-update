@@ -101,4 +101,4 @@ fi
 [ -z "${tray_updates_per_page}" ] && tray_updates_per_page="0"
 [ -z "${tray_icon_style}" ] && tray_icon_style="blue"
 # shellcheck disable=SC2034
-[ "${highlight_packages_updates_set}" != "true" ] && highlight_packages_updates="linux linux-lts linux-zen linux-hardened linux-rt linux-rt-lts systemd"
+[ "${highlight_packages_updates_set}" != "true" ] && highlight_packages_updates="linux-cachyos linux-cachyos-bore linux-cachyos-bmq linux-cachyos-deckify linux-cachyos-eevdf linux-cachyos-lts linux-cachyos-hardened linux-cachyos-rc linux-cachyos-server linux-cachyos-rt-bore systemd"

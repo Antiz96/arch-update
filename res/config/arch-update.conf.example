@@ -11,7 +11,7 @@
 #NewsNum=5
 #NewsTimeout=10
 #UpdateCheckTimeout=30
-#HighlightPackagesUpdates=linux linux-lts linux-zen linux-hardened linux-rt linux-rt-lts systemd
+#HighlightPackagesUpdates=linux-cachyos linux-cachyos-bore linux-cachyos-bmq linux-cachyos-deckify linux-cachyos-eevdf linux-cachyos-lts linux-cachyos-hardened linux-cachyos-rc linux-cachyos-server linux-cachyos-rt-bore systemd
 #AURHelper=paru
 #PrivilegeElevationCommand=sudo
 #KeepOldPackages=3
