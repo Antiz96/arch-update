@@ -133,7 +133,7 @@ msgid "Would you like to remove these Flatpak unused packages now? [y/N]"
 msgstr "是否现在移除这些未使用的 Flatpak 包？[y/N]"
 
 #: src/lib/flatpak_unused_packages.sh:21 src/lib/full_upgrade.sh:19
-#: src/lib/kernel_reboot.sh:15 src/lib/list_packages.sh:83
+#: src/lib/kernel_reboot.sh:15 src/lib/list_packages.sh:97
 #: src/lib/orphan_packages.sh:21 src/lib/packages_cache.sh:41
 #: src/lib/pacnew_files.sh:21
 #, sh-format
@@ -141,7 +141,7 @@ msgid "Y"
 msgstr "Y"
 
 #: src/lib/flatpak_unused_packages.sh:21 src/lib/full_upgrade.sh:19
-#: src/lib/kernel_reboot.sh:15 src/lib/list_packages.sh:83
+#: src/lib/kernel_reboot.sh:15 src/lib/list_packages.sh:97
 #: src/lib/orphan_packages.sh:21 src/lib/packages_cache.sh:41
 #: src/lib/pacnew_files.sh:21
 #, sh-format
@@ -480,32 +480,32 @@ msgstr "URL："
 msgid "Looking for updates...\\n"
 msgstr "正在查找更新...\\n"
 
-#: src/lib/list_packages.sh:40
+#: src/lib/list_packages.sh:54
 #, sh-format
 msgid "Packages:"
 msgstr "软件包："
 
-#: src/lib/list_packages.sh:50
+#: src/lib/list_packages.sh:64
 #, sh-format
 msgid "AUR Packages:"
 msgstr "AUR 软件包："
 
-#: src/lib/list_packages.sh:60
+#: src/lib/list_packages.sh:74
 #, sh-format
 msgid "Flatpak Packages:"
 msgstr "Flatpak 包："
 
-#: src/lib/list_packages.sh:67
+#: src/lib/list_packages.sh:81
 #, sh-format
 msgid "No update available\\n"
 msgstr "没有可用的更新\\n"
 
-#: src/lib/list_packages.sh:79
+#: src/lib/list_packages.sh:93
 #, sh-format
 msgid "Proceed with update? [Y/n]"
 msgstr "是否继续更新？[Y/n]"
 
-#: src/lib/list_packages.sh:90
+#: src/lib/list_packages.sh:104
 #, sh-format
 msgid "The update has been aborted\\n"
 msgstr "更新已中止\\n"
