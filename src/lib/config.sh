@@ -46,6 +46,11 @@ if [ -f "${config_file}" ]; then
 	# shellcheck disable=SC2034
 	update_check_timeout=$(grep -E '^[[:space:]]*UpdateCheckTimeout[[:space:]]*=[[:space:]]*[0-9][0-9]*[[:space:]]*$' "${config_file}" 2> /dev/null | awk -F '=' '{print $2}' | tr -d '[:space:]')
 
+	# Check the "HighlightPackagesUpdates" option in arch-update.conf
+	# shellcheck disable=SC2034
+	highlight_packages_updates_set=$(grep -qE '^[[:space:]]*HighlightPackagesUpdates[[:space:]]*=' "${config_file}" 2> /dev/null && echo "true")
+	highlight_packages_updates=$(grep -E '^[[:space:]]*HighlightPackagesUpdates[[:space:]]*=' "${config_file}" 2> /dev/null | head -n 1 | awk -F '=' '{print $2}' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//;s/  */ /g')
+
 	# Check the "AURHelper" option in arch-update.conf
 	# shellcheck disable=SC2034
 	aur_helper=$(grep -E '^[[:space:]]*AURHelper[[:space:]]*=[[:space:]]*(paru|yay|pikaur)[[:space:]]*$' "${config_file}" 2> /dev/null | awk -F '=' '{print $2}' | tr -d '[:space:]')
@@ -95,3 +100,5 @@ fi
 [ -z "${uninstalled_packages_num}" ] && uninstalled_packages_num="0"
 [ -z "${tray_updates_per_page}" ] && tray_updates_per_page="0"
 [ -z "${tray_icon_style}" ] && tray_icon_style="blue"
+# shellcheck disable=SC2034
+[ "${highlight_packages_updates_set}" != "true" ] && highlight_packages_updates="linux linux-lts linux-zen linux-hardened linux-rt linux-rt-lts systemd"

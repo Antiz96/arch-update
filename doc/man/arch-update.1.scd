@@ -1,4 +1,4 @@
-arch-update(1) ["Arch-Update 4.6.0" ["Arch-Update Manual"]]
+arch-update(1) ["Arch-Update 4.7.0" ["Arch-Update Manual"]]
 
 # NAME
 

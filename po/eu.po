@@ -7,7 +7,7 @@
 # Eder Etxebarria <eder.etxebarria@ni.eus>, 2026
 msgid ""
 msgstr ""
-"Project-Id-Version: Arch-Update 4.6.0\n"
+"Project-Id-Version: Arch-Update 4.7.0\n"
 "Report-Msgid-Bugs-To: https://github.com/Antiz96/arch-update/issues\n"
 "POT-Creation-Date: 2024-03-17 16:22+0100\n"
 "PO-Revision-Date: 2026-10-23 13:30+0200\n"
@@ -149,7 +149,7 @@ msgid "Would you like to remove these Flatpak unused packages now? [y/N]"
 msgstr "Erabili gabeko Flatpak pakete hauek orain kendu nahi dituzu? [b/E]"
 
 #: src/lib/flatpak_unused_packages.sh:21 src/lib/full_upgrade.sh:19
-#: src/lib/kernel_reboot.sh:15 src/lib/list_packages.sh:83
+#: src/lib/kernel_reboot.sh:15 src/lib/list_packages.sh:97
 #: src/lib/orphan_packages.sh:21 src/lib/packages_cache.sh:41
 #: src/lib/pacnew_files.sh:21
 #, sh-format
@@ -157,7 +157,7 @@ msgid "Y"
 msgstr "B"
 
 #: src/lib/flatpak_unused_packages.sh:21 src/lib/full_upgrade.sh:19
-#: src/lib/kernel_reboot.sh:15 src/lib/list_packages.sh:83
+#: src/lib/kernel_reboot.sh:15 src/lib/list_packages.sh:97
 #: src/lib/orphan_packages.sh:21 src/lib/packages_cache.sh:41
 #: src/lib/pacnew_files.sh:21
 #, sh-format
@@ -526,32 +526,32 @@ msgstr "URL:"
 msgid "Looking for updates...\\n"
 msgstr "Eguneraketak bilatzen...\\n"
 
-#: src/lib/list_packages.sh:40
+#: src/lib/list_packages.sh:54
 #, sh-format
 msgid "Packages:"
 msgstr "Paketeak:"
 
-#: src/lib/list_packages.sh:50
+#: src/lib/list_packages.sh:64
 #, sh-format
 msgid "AUR Packages:"
 msgstr "AUR paketeak:"
 
-#: src/lib/list_packages.sh:60
+#: src/lib/list_packages.sh:74
 #, sh-format
 msgid "Flatpak Packages:"
 msgstr "Flatpak paketeak:"
 
-#: src/lib/list_packages.sh:67
+#: src/lib/list_packages.sh:81
 #, sh-format
 msgid "No update available\\n"
 msgstr "Ez dago eguneraketa erabilgarririk\\n"
 
-#: src/lib/list_packages.sh:79
+#: src/lib/list_packages.sh:93
 #, sh-format
 msgid "Proceed with update? [Y/n]"
 msgstr "Eguneraketarekin jarraitu? [B/e]"
 
-#: src/lib/list_packages.sh:90
+#: src/lib/list_packages.sh:104
 #, sh-format
 msgid "The update has been aborted\\n"
 msgstr "Eguneraketa bertan behera utzi da\\n"

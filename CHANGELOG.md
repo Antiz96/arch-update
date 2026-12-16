@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v4.7.0](https://github.com/Antiz96/arch-update/releases/tag/v4.7.0) - 2026-12-16
+
+### Features
+
+- Add the new `HighlightPackagesUpdates` option ([#907](https://github.com/Antiz96/arch-update/pull/907)) - ([bc4051e](https://github.com/Antiz96/arch-update/commit/bc4051ea81b256e9d7d22993c18b2e5c3f13d9ed)) by @Antiz96
+
+### Miscellaneous
+
+- *(deps)* Lock file maintenance ([#904](https://github.com/Antiz96/arch-update/pull/904)) - ([83d1455](https://github.com/Antiz96/arch-update/commit/83d1455ccd199374afb5ed2a9b96e8b9f968d3a4)) by @renovate[bot]
+- *(i18n)* Update translation files ([#908](https://github.com/Antiz96/arch-update/pull/908)) - ([6ea7a55](https://github.com/Antiz96/arch-update/commit/6ea7a553131343ae3ded04d6e16b29498454b7a5)) by @Antiz96
+- *(i18n)* Update Hungarian translation ([#905](https://github.com/Antiz96/arch-update/pull/905)) - ([f765154](https://github.com/Antiz96/arch-update/commit/f76515444dd846813442f5d843b9fd56b29614c9)) by @Impostor0729
+
 ## [v4.6.0](https://github.com/Antiz96/arch-update/releases/tag/v4.6.0) - 2026-12-12
 
 ### Features

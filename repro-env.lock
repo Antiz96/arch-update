@@ -1,5 +1,5 @@
 [container]
-image = "docker.io/archlinux/archlinux@sha256:648f6c5ce6d50f6575dfa8a35f49ea8077bab794ef1142bd52dcd7739d2f2ca9"
+image = "docker.io/archlinux/archlinux@sha256:1b2a9bffe7068f1fdfddec3e2db27dbfe760114209cf4821c32c00d3baab1f13"
 
 [[package]]
 name = "compiler-rt"
@@ -35,11 +35,11 @@ signature = "iQIzBAABCgAdFiEE4kC1fixGMLp2ji8m/BtUfI2BcsgFAmoI97oACgkQ/BtUfI2Bcsi
 
 [[package]]
 name = "libgit2"
-version = "1:1.9.7-2"
+version = "1:1.9.8-1"
 system = "archlinux"
-url = "https://archive.archlinux.org/packages/l/libgit2/libgit2-1:1.9.7-2-x86_64.pkg.tar.zst"
-sha256 = "24f4792756a139075750df9395c0d0486f4755fc8b434fcf8f4b99bb79b13634"
-signature = "iQEzBAABCgAdFiEEFRnVq6Zb9vwrc8dWek52CV2KUuQFAmrc7yAACgkQek52CV2KUuT1wgf/c4DQNgsChLJgdyGLHyG4/OgOulqsqoAjagRwpva6jplGDb2NBzrQsp8nF7hIztyT/mkDGndDhiqJciQqhOy/DhVfcWnTwpOLlz3OzQUcCgN0CuZzCDwI4b7aY+sDx4i0uXJqUzEzuxTDvyZN9yoG7qNSjd3/G5PhtpszKAsGHGIsrAuDJTHgsqYUhqku/VIyR1ujMR2dmbn35Yi3OP5lDJ1cKJ7/Y3mmqdy+OE13dzzNnWD198Zo377Da7xWahUHtyVqDM44iXUWBoMxCnu3IPfRolRq+71oUSrfPv3aN1rXlcIOrgSKTj/VpjFfLuiSb7ptJdQa5Bj/Q1F4c9V1CQ=="
+url = "https://archive.archlinux.org/packages/l/libgit2/libgit2-1:1.9.8-1-x86_64.pkg.tar.zst"
+sha256 = "13af5f33aff14996faccb451cb67fc541cffc1683bb6c48b6577eb8b2144856a"
+signature = "iQIzBAABCgAdFiEEsNZSlUdmBrcfDG+CqF6BHrTKLggFAmshLm0ACgkQqF6BHrTKLgir2w/+JKdaHUBspEB/0+9Pd3kuMuQEewgVUhORys2BJRXFE1ZF8ydHJjcE0Vi4/hAyQ19YNTL5oJIAAy9HHlZpnQ31pWmoN0iO1PfiaWJJUkV9aKspMjmHjM1nF5/QCLTfZ0cxeCDEDC4SZAl9jLMTnt38c7kZycGcdfOOFXaxT0clAnlLevMXvkcBrCCRWUwQm4m28GTeJwUoED/USXOHmM+vRzuEcOmp/VZhQsd2ilhe9HqcU90HUyZbnmPZCxHmpAjr7biqItPNuTjAazrgenilcOChOfJL/bUoNXndG2cSFAkLYuaYi2r5Wz5R5xrStUZAfjn7UChJ6gWVec6sCmgFEDKuXkA1PeBIx7h9c2f6rEdE2JsrtOuvVEjjzoZwUkSFiQwHE0aihzTFO2G8mW8U4+3+e/Sj4LC+/jvg7ZmwdCkIn0t0kPQ7PzxsERnNbngExt9AbCk4YPFQGWUnLpLPii5gxhdAHtprTYRI5LVD1uRHRFqAZPtxxLClZ9vl5KTj0I58tw6mOROMm2P86V0ahhmCWBVUIe60/WKqB+LB3jpvvaDlOhsN22n0ILWuSRRBZ9cdyzKkBtrh8vAAfZsyIt6l/te+8CaYgx1ysAKo8YKIx+kUR6EY8ipNEVehg1wXxZXMSS8vtnW7HwhU4EnyDOWuGDk5PEx89SX6nE3TUDI="
 
 [[package]]
 name = "libisl"
