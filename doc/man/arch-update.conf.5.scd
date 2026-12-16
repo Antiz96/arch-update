@@ -49,6 +49,9 @@ Options are case sensitive, so capital letters have to be respected.
 *UpdateCheckTimeout=[Num]*
 	Timeout threshold for the packages updates check requests (including AUR and Flatpak packages). The value is expressed in seconds and has to be an integer. Setting this option to "0" results in no timeout (no time limit for requests to complete). Defaults to 30.
 
+*HighlightPackagesUpdates=[Packages List]*
+	Space separated list of packages to highlight (by coloring them in yellow) if present in the update list, allowing to identify pending updates for specific packages more easily (requires the "NoColor" option to be disabled). Setting this option to an empty value disables the highlighting entirely. Defaults to the list of officially supported kernel packages and systemd (since kernel updates may indicate the need for a post-upgrade reboot, while systemd updates may indicate the need to restart systemd services): linux linux-lts linux-zen linux-hardened linux-rt linux-rt-lts systemd
+
 *AURHelper=[AUR Helper]*
 	AUR helper to be used for AUR packages support. Valid values are `paru`, `yay` or `pikaur`. If this option is not set, Arch-Update will use the first AUR helper available in the following order: `paru` then `yay` then `pikaur` (in case none of them is installed, Arch-Update will not take AUR packages into account).
 
