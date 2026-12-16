@@ -96,8 +96,9 @@ fi
 [ -z "${news_num}" ] && news_num="5"
 [ -z "${news_timeout}" ] && news_timeout="10"
 [ -z "${update_check_timeout}" ] && update_check_timeout="30"
-[ "${highlight_packages_updates_set}" != "true" ] && highlight_packages_updates="linux linux-lts linux-zen linux-hardened linux-rt linux-rt-lts systemd"
 [ -z "${old_packages_num}" ] && old_packages_num="3"
 [ -z "${uninstalled_packages_num}" ] && uninstalled_packages_num="0"
 [ -z "${tray_updates_per_page}" ] && tray_updates_per_page="0"
 [ -z "${tray_icon_style}" ] && tray_icon_style="blue"
+# shellcheck disable=SC2034
+[ "${highlight_packages_updates_set}" != "true" ] && highlight_packages_updates="linux linux-lts linux-zen linux-hardened linux-rt linux-rt-lts systemd"

@@ -14,6 +14,7 @@ color_update_list() {
 	local line pkgname oldver newver counter seg pkg_color highlight_pkg
 	local -a old_vers new_vers highlight_packages
 
+	# shellcheck disable=SC2154
 	read -ra highlight_packages <<< "${highlight_packages_updates}"
 
 	while IFS= read -r line; do
@@ -23,6 +24,7 @@ color_update_list() {
 		pkg_color=""
 		for highlight_pkg in "${highlight_packages[@]}"; do
 			if [ "${pkgname}" = "${highlight_pkg}" ]; then
+				# shellcheck disable=SC2154
 				pkg_color="${yellow}"
 				break
 			fi
