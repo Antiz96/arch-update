@@ -11,12 +11,25 @@ source "${libdir}/check_updates.sh"
 
 # Re-color update list output with version diff highlighting
 color_update_list() {
-	local line pkgname oldver newver counter seg
-	local -a old_vers new_vers
+	local line pkgname oldver newver counter seg pkg_color highlight_pkg
+	local -a old_vers new_vers highlight_packages
+
+	# shellcheck disable=SC2154
+	read -ra highlight_packages <<< "${highlight_packages_updates}"
 
 	while IFS= read -r line; do
 		[ -z "${line}" ] && continue
 		read -r pkgname oldver _ newver <<< "${line}"
+
+		pkg_color=""
+		for highlight_pkg in "${highlight_packages[@]}"; do
+			if [ "${pkgname}" = "${highlight_pkg}" ]; then
+				# shellcheck disable=SC2154
+				pkg_color="${yellow}"
+				break
+			fi
+		done
+
 		IFS='-' read -r old_vers_upstream _old_vers_release <<< "${oldver}"
 		IFS='-' read -r new_vers_upstream _new_vers_release <<< "${newver}"
 		IFS=':.' read -ra old_vers <<< "${old_vers_upstream}"
@@ -27,8 +40,9 @@ color_update_list() {
 			counter=$(( counter + ${#old_vers[${seg}]} + 1 ))
 			seg=$(( seg + 1 ))
 		done
+
 		# shellcheck disable=SC2154
-		printf "%b %b -> %b\n" "${bold}${pkgname}${color_off}" "${oldver:0:${counter}}${red}${bold}${oldver:${counter}}${color_off}" "${newver:0:${counter}}${green}${bold}${newver:${counter}}${color_off}"
+		printf "%b %b -> %b\n" "${bold}${pkg_color}${pkgname}${color_off}" "${oldver:0:${counter}}${red}${bold}${oldver:${counter}}${color_off}" "${newver:0:${counter}}${green}${bold}${newver:${counter}}${color_off}"
 	done
 }
 
