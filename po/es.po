@@ -393,11 +393,11 @@ msgstr ""
 "${name}.conf(5)."
 
 #: src/lib/invalid_option.sh:7
-#, fuzzy, sh-format
+#, sh-format
 msgid "Invalid option: ${option}\\nTry '${name} --help' for more information"
 msgstr ""
-"${name}: opción no válida -- «${option}»\\nPruebe «${name} --help» para "
-"obtener más información"
+"Opción no válida: ${option}\\nPruebe «${name} --help» para obtener más "
+"información"
 
 #: src/lib/kernel_reboot.sh:10
 #, sh-format
@@ -811,6 +811,7 @@ msgstr ""
 #, sh-format
 msgid "Systray applet binary not found"
 msgstr ""
+"No se ha encontrado el binario del applet de la bandeja del sistema"
 
 #: src/lib/tray.sh:62
 #, sh-format
