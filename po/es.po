@@ -636,11 +636,12 @@ msgid "Cached Packages:"
 msgstr "Paquetes almacenados en la caché:"
 
 #: src/lib/packages_cache.sh:27
-#, fuzzy, sh-format
+#, sh-format
 msgid ""
 "Would you like to remove this old or uninstalled package from the cache now? "
 "[Y/n]"
-msgstr "¿Desea eliminarlos de la caché ahora? [S/n]"
+msgstr ""
+"¿Desea eliminar ahora este paquete antiguo o desinstalado de la caché? [S/n]"
 
 #: src/lib/packages_cache.sh:30
 #, sh-format
@@ -651,11 +652,13 @@ msgstr ""
 "antiguos y/o desinstalados\\n"
 
 #: src/lib/packages_cache.sh:36
-#, fuzzy, sh-format
+#, sh-format
 msgid ""
 "Would you like to remove these old and / or uninstalled packages from the "
 "cache now? [Y/n]"
-msgstr "¿Desea eliminarlos de la caché ahora? [S/n]"
+msgstr ""
+"¿Desea eliminar ahora estos paquetes antiguos y/o desinstalados de la caché? "
+"[S/n]"
 
 #: src/lib/packages_cache.sh:44 src/lib/packages_cache.sh:65
 #, sh-format
