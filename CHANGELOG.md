@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v4.7.1](https://github.com/Antiz96/arch-update/releases/tag/v4.7.1) - 2026-12-22
+
+### Miscellaneous
+
+- *(deps)* Update Rust crate tokio to 1.55.0 ([#912](https://github.com/Antiz96/arch-update/pull/912)) - ([cb3ba00](https://github.com/Antiz96/arch-update/commit/cb3ba0009e9c4b3a5b8b2acc281077e41983e56e)) by @renovate[bot]
+- *(deps)* Update Rust crate notify to 9.0.1 ([#910](https://github.com/Antiz96/arch-update/pull/910)) - ([f9980e1](https://github.com/Antiz96/arch-update/commit/f9980e113f6ab5028c5e031dd8531a9b7b6e2ccb)) by @renovate[bot]
+- *(i18n)* Update Spanish translation ([#913](https://github.com/Antiz96/arch-update/pull/913)) - ([f2b9a2d](https://github.com/Antiz96/arch-update/commit/f2b9a2dbf5a650712a0fc9470aeec7e7ec8eebc5)) by @RdeReconcy
+
 ## [v4.7.0](https://github.com/Antiz96/arch-update/releases/tag/v4.7.0) - 2026-12-16
 
 ### Features
