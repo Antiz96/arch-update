@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: Arch-Update 4.7.1\n"
 "Report-Msgid-Bugs-To: https://github.com/Antiz96/arch-update/issues\n"
 "POT-Creation-Date: 2024-03-17 16:22+0100\n"
-"PO-Revision-Date: 2026-12-23 13:41-0300\n"
+"PO-Revision-Date: 2026-12-23 15:12-0300\n"
 "Last-Translator: Ândreo Barros <andreo.dias.barros@gmail.com>\n"
 "Language-Team: Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -799,7 +799,7 @@ msgstr ""
 #: src/lib/tray.sh:46
 #, sh-format
 msgid "Systray applet binary not found"
-msgstr ""
+msgstr "O binário do applet de bandeja do sistema não foi encontrado"
 
 #: src/lib/tray.sh:62
 #, sh-format
