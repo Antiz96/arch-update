@@ -11,10 +11,12 @@
 #NewsNum=5
 #NewsTimeout=10
 #UpdateCheckTimeout=30
+#HighlightPackagesUpdates=linux linux-lts linux-zen linux-hardened linux-rt linux-rt-lts systemd
 #AURHelper=paru
 #PrivilegeElevationCommand=sudo
 #KeepOldPackages=3
 #KeepUninstalledPackages=0
+#HideCachedPackagesList
 #DiffProg=$DIFFPROG
 #ShowTrayWhenRelevant
 #TrayUpdatesPerPage=0
