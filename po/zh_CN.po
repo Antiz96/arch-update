@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: Arch-Update 4.7.1\n"
 "Report-Msgid-Bugs-To: https://github.com/Antiz96/arch-update/issues\n"
 "POT-Creation-Date: 2024-03-17 16:22+0100\n"
-"PO-Revision-Date: 2026-09-29 12:00+0800\n"
+"PO-Revision-Date: 2026-12-24 10:00+0800\n"
 "Last-Translator: taotieren <admin@taotieren.com>\n"
 "Language: zh_CN\n"
 "MIME-Version: 1.0\n"
@@ -25,7 +25,7 @@ msgstr "你的主 ALHP 镜像已过期！\\n"
 #: src/lib/alhp_check.sh:20
 #, sh-format
 msgid "The following packages still have pending ALHP builds:"
-msgstr "以下软件包仍有待构建的 ALHP 包："
+msgstr "以下软件包仍有待处理的 ALHP 构建："
 
 #: src/lib/alhp_check.sh:23
 #, sh-format
@@ -106,7 +106,7 @@ msgstr ""
 msgid ""
 "No configuration file found\\nYou can generate one with \"${name} --gen-"
 "config\""
-msgstr "未找到配置文件\\n你可以使用 \"${name} --gen-config\" 生成一个\\n"
+msgstr "未找到配置文件\\n你可以使用 \"${name} --gen-config\" 生成一个"
 
 #: src/lib/edit-config.sh:13
 #, sh-format
@@ -160,7 +160,7 @@ msgstr "正在移除未使用的 Flatpak 包..."
 msgid ""
 "An error has occurred during the removal process\\nThe removal has been "
 "aborted\\n"
-msgstr "移除过程中发生错误，已中止移除\\n"
+msgstr "移除过程中发生错误\\n已中止移除\\n"
 
 #: src/lib/flatpak_unused_packages.sh:30 src/lib/orphan_packages.sh:31
 #, sh-format
@@ -354,10 +354,9 @@ msgstr ""
 "手册页。"
 
 #: src/lib/invalid_option.sh:7
-#, fuzzy, sh-format
+#, sh-format
 msgid "Invalid option: ${option}\\nTry '${name} --help' for more information"
-msgstr ""
-"${name}：无效选项 -- '${option}'\\n请尝试 '${name} --help' 获取更多信息"
+msgstr "无效选项：${option}\\n请尝试 '${name} --help' 获取更多信息"
 
 #: src/lib/kernel_reboot.sh:10
 #, sh-format
@@ -570,32 +569,32 @@ msgstr "未找到孤立包\\n"
 #: src/lib/packages_cache.sh:21
 #, sh-format
 msgid "Cached Packages:\\nThere's an old or uninstalled cached package\\n"
-msgstr "缓存的包：\\n存在旧的或未安装的缓存包\\n"
+msgstr "缓存包：\\n存在旧的或未安装的缓存包\\n"
 
 #: src/lib/packages_cache.sh:23 src/lib/packages_cache.sh:32
 #, sh-format
 msgid "Cached Packages:"
-msgstr "缓存的包："
+msgstr "缓存包："
 
 #: src/lib/packages_cache.sh:27
-#, fuzzy, sh-format
+#, sh-format
 msgid ""
 "Would you like to remove this old or uninstalled package from the cache now? "
 "[Y/n]"
-msgstr "是否现在从缓存中移除它们？[Y/n]"
+msgstr "是否现在从缓存中移除这个旧的或未安装的缓存包？[Y/n]"
 
 #: src/lib/packages_cache.sh:30
 #, sh-format
 msgid ""
 "Cached Packages:\\nThere are old and / or uninstalled cached packages\\n"
-msgstr "缓存的包：\\n存在旧的及 / 或卸载的缓存包\\n"
+msgstr "缓存包：\\n存在旧的及 / 或未安装的缓存包\\n"
 
 #: src/lib/packages_cache.sh:36
-#, fuzzy, sh-format
+#, sh-format
 msgid ""
 "Would you like to remove these old and / or uninstalled packages from the "
 "cache now? [Y/n]"
-msgstr "是否现在从缓存中移除它们？[Y/n]"
+msgstr "是否现在从缓存中移除这些旧的及 / 或未安装的缓存包？[Y/n]"
 
 #: src/lib/packages_cache.sh:44 src/lib/packages_cache.sh:65
 #, sh-format
@@ -730,7 +729,7 @@ msgstr ""
 #: src/lib/tray.sh:46
 #, sh-format
 msgid "Systray applet binary not found"
-msgstr ""
+msgstr "未找到系统托盘小程序可执行文件"
 
 #: src/lib/tray.sh:62
 #, sh-format
