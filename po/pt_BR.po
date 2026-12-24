@@ -4,7 +4,7 @@
 #
 # Translators:
 # Diego N.S <degons490@gmail.com>, 2026
-# SPDX-FileCopyrightText: 2026 Ândreo Barros <andreo.dias.barros@gmail.com>
+# Ândreo Barros <andreo.dias.barros@gmail.com>, 2026
 msgid ""
 msgstr ""
 "Project-Id-Version: Arch-Update 4.7.1\n"
@@ -636,8 +636,7 @@ msgid ""
 "Would you like to remove this old or uninstalled package from the cache now? "
 "[Y/n]"
 msgstr ""
-"Gostaria de remover este pacote antigo ou desinstalado do cache agora? "
-"[S/n]"
+"Gostaria de remover este pacote antigo ou desinstalado do cache agora? [S/n]"
 
 #: src/lib/packages_cache.sh:30
 #, sh-format
@@ -651,8 +650,8 @@ msgid ""
 "Would you like to remove these old and / or uninstalled packages from the "
 "cache now? [Y/n]"
 msgstr ""
-"Gostaria de remover estes pacotes antigos e/ou desinstalados do "
-"cache agora? [S/n]"
+"Gostaria de remover estes pacotes antigos e/ou desinstalados do cache agora? "
+"[S/n]"
 
 #: src/lib/packages_cache.sh:44 src/lib/packages_cache.sh:65
 #, sh-format
