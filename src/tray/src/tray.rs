@@ -256,12 +256,12 @@ impl ksni::Tray for ArchUpdateTray {
             .into(),
             StandardItem {
                 label: gettext("Check for updates"),
-                activate: Box::new(
-                    |_, _xdg_token| match Command::new("arch-update").arg("--check").spawn() {
+                activate: Box::new(|_, _xdg_token| {
+                    match Command::new("arch-update").arg("--check").spawn() {
                         Ok(_) => info!("Arch-Update check executed"),
                         Err(error) => error!("Failed to execute Arch-Update check: {error}"),
-                    },
-                ),
+                    }
+                }),
                 ..Default::default()
             }
             .into(),
