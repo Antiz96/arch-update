@@ -101,7 +101,7 @@ fn build_updates_submenu_pagination(
 
             StandardItem {
                 label: (*update).into(),
-                activate: Box::new(move |_| {
+                activate: Box::new(move |_, _xdg_token| {
                     open_package_url(&package);
                 }),
                 ..Default::default()
@@ -112,7 +112,7 @@ fn build_updates_submenu_pagination(
 
     if updates_per_page > 0 && end < updates.len() {
         menu.push(
-            SubMenu {
+            Submenu {
                 label: gettext("Next page"),
                 submenu: build_updates_submenu_pagination(updates, page + 1, updates_per_page),
                 ..Default::default()

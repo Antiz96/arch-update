@@ -83,7 +83,7 @@ impl ksni::Tray for ArchUpdateTray {
     }
 
     // Run Arch-Update via the desktop file when activated (left click)
-    fn activate(&mut self, _x: i32, _y: i32) {
+    fn activate(&mut self, _x: i32, _y: i32, _xdg_token: Option<String>) {
         tray_helpers::launch_arch_update(&self.desktop_file);
     }
 
@@ -130,7 +130,7 @@ impl ksni::Tray for ArchUpdateTray {
                 menu.push(
                     StandardItem {
                         label,
-                        activate: Box::new(move |_| {
+                        activate: Box::new(move |_, _xdg_token| {
                             tray_helpers::launch_arch_update(&desktop_file);
                         }),
                         ..Default::default()
@@ -146,7 +146,7 @@ impl ksni::Tray for ArchUpdateTray {
             let count = tray_helpers::get_updates_count(&self.updates_statefile_type.all);
 
             menu.push(
-                SubMenu {
+                Submenu {
                     label: gettext("All ({count})").replace("{count}", &count.to_string()),
                     submenu: tray_helpers::build_updates_submenu(&self.updates_statefile_type.all),
                     ..Default::default()
@@ -160,7 +160,7 @@ impl ksni::Tray for ArchUpdateTray {
 
         if count > 0 {
             menu.push(
-                SubMenu {
+                Submenu {
                     label: gettext("Packages ({count})").replace("{count}", &count.to_string()),
                     submenu: tray_helpers::build_updates_submenu(
                         &self.updates_statefile_type.packages,
@@ -176,7 +176,7 @@ impl ksni::Tray for ArchUpdateTray {
 
         if count > 0 {
             menu.push(
-                SubMenu {
+                Submenu {
                     label: gettext("AUR ({count})").replace("{count}", &count.to_string()),
                     submenu: tray_helpers::build_updates_submenu(&self.updates_statefile_type.aur),
                     ..Default::default()
@@ -190,7 +190,7 @@ impl ksni::Tray for ArchUpdateTray {
 
         if count > 0 {
             menu.push(
-                SubMenu {
+                Submenu {
                     label: gettext("Flatpak ({count})").replace("{count}", &count.to_string()),
                     submenu: tray_helpers::build_updates_submenu(
                         &self.updates_statefile_type.flatpak,
@@ -248,7 +248,7 @@ impl ksni::Tray for ArchUpdateTray {
             MenuItem::Separator,
             StandardItem {
                 label: gettext("Run Arch-Update"),
-                activate: Box::new(move |_| {
+                activate: Box::new(move |_, _xdg_token| {
                     tray_helpers::launch_arch_update(&desktop_file);
                 }),
                 ..Default::default()
@@ -257,7 +257,7 @@ impl ksni::Tray for ArchUpdateTray {
             StandardItem {
                 label: gettext("Check for updates"),
                 activate: Box::new(
-                    |_| match Command::new("arch-update").arg("--check").spawn() {
+                    |_, _xdg_token| match Command::new("arch-update").arg("--check").spawn() {
                         Ok(_) => info!("Arch-Update check executed"),
                         Err(error) => error!("Failed to execute Arch-Update check: {error}"),
                     },
@@ -267,7 +267,7 @@ impl ksni::Tray for ArchUpdateTray {
             .into(),
             StandardItem {
                 label: gettext("Exit"),
-                activate: Box::new(|_| {
+                activate: Box::new(|_, _xdg_token| {
                     info!("Exited on user request");
                     process::exit(0);
                 }),
