@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v4.7.2](https://github.com/Antiz96/arch-update/releases/tag/v4.7.2) - 2026-12-26
+
+### Miscellaneous
+
+- *(deps)* Update Rust crate ksni to 0.4.0 ([#920](https://github.com/Antiz96/arch-update/pull/920)) - ([4d40e37](https://github.com/Antiz96/arch-update/commit/4d40e370ab5e216e742d70874c53e905f3e42dd7)) by @renovate[bot]
+- *(i18n)* Update Italian translation ([#921](https://github.com/Antiz96/arch-update/pull/921)) - ([7f17191](https://github.com/Antiz96/arch-update/commit/7f17191812bf95c41018a9701cf28995a3ebc20b)) by @BeniaminoNardone
+- *(i18n)* Update Bulgarian translation ([#919](https://github.com/Antiz96/arch-update/pull/919)) - ([d094244](https://github.com/Antiz96/arch-update/commit/d0942446937cfd037a1d0a6663b4e319c0ed6dcd)) by @compulsions
+- *(i18n)* Update Simplified Chinese translation ([#917](https://github.com/Antiz96/arch-update/pull/917)) - ([4d429f3](https://github.com/Antiz96/arch-update/commit/4d429f3be652f495af2adf062738a470704058ea)) by @taotieren
+- *(i18n)* Update Brazilian Portuguese translation ([#915](https://github.com/Antiz96/arch-update/pull/915)) - ([f8a8fab](https://github.com/Antiz96/arch-update/commit/f8a8fabd52dd8e3dafb08e784e731c30717fccec)) by @andreoBarros
+
 ## [v4.7.1](https://github.com/Antiz96/arch-update/releases/tag/v4.7.1) - 2026-12-22
 
 ### Miscellaneous

@@ -4,19 +4,21 @@
 #
 # Translators:
 # Diego N.S <degons490@gmail.com>, 2026
+# Ândreo Barros <andreo.dias.barros@gmail.com>, 2026
 msgid ""
 msgstr ""
-"Project-Id-Version: Arch-Update 4.7.1\n"
+"Project-Id-Version: Arch-Update 4.7.2\n"
 "Report-Msgid-Bugs-To: https://github.com/Antiz96/arch-update/issues\n"
 "POT-Creation-Date: 2024-03-17 16:22+0100\n"
-"PO-Revision-Date: 2026-09-26 23:27-0300\n"
-"Last-Translator: Diego N.S <degons490@gmail.com>\n"
-"Language-Team: Portuguese (Brazil)\n"
+"PO-Revision-Date: 2026-12-23 15:12-0300\n"
+"Last-Translator: Ândreo Barros <andreo.dias.barros@gmail.com>\n"
+"Language-Team: Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Lokalize 26.12.0\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 #: src/lib/alhp_check.sh:14
 #, sh-format
@@ -390,11 +392,10 @@ msgstr ""
 "${name}.conf(5)."
 
 #: src/lib/invalid_option.sh:7
-#, fuzzy, sh-format
+#, sh-format
 msgid "Invalid option: ${option}\\nTry '${name} --help' for more information"
 msgstr ""
-"${name}: opção inválida -- '${option}'\\nTente '${name} --help' para mais "
-"informações"
+"Opção inválida: ${option}\\nTente '${name} --help' para mais informações"
 
 #: src/lib/kernel_reboot.sh:10
 #, sh-format
@@ -631,11 +632,12 @@ msgid "Cached Packages:"
 msgstr "Pacotes em Cache:"
 
 #: src/lib/packages_cache.sh:27
-#, fuzzy, sh-format
+#, sh-format
 msgid ""
 "Would you like to remove this old or uninstalled package from the cache now? "
 "[Y/n]"
-msgstr "Gostaria de removê-los do cache agora? [S/n]"
+msgstr ""
+"Gostaria de remover este pacote antigo ou desinstalado do cache agora? [S/n]"
 
 #: src/lib/packages_cache.sh:30
 #, sh-format
@@ -644,11 +646,13 @@ msgid ""
 msgstr "Pacotes em Cache:\\nHá pacotes em cache antigos e/ou desinstalados\\n"
 
 #: src/lib/packages_cache.sh:36
-#, fuzzy, sh-format
+#, sh-format
 msgid ""
 "Would you like to remove these old and / or uninstalled packages from the "
 "cache now? [Y/n]"
-msgstr "Gostaria de removê-los do cache agora? [S/n]"
+msgstr ""
+"Gostaria de remover estes pacotes antigos e/ou desinstalados do cache agora? "
+"[S/n]"
 
 #: src/lib/packages_cache.sh:44 src/lib/packages_cache.sh:65
 #, sh-format
@@ -795,7 +799,7 @@ msgstr ""
 #: src/lib/tray.sh:46
 #, sh-format
 msgid "Systray applet binary not found"
-msgstr ""
+msgstr "O binário do applet de bandeja do sistema não foi encontrado"
 
 #: src/lib/tray.sh:62
 #, sh-format

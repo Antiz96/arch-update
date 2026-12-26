@@ -6,7 +6,7 @@
 # Momchil Nikolov momchil.nikolov@outlook.com, 2026
 msgid ""
 msgstr ""
-"Project-Id-Version: Arch-Update 4.7.1\n"
+"Project-Id-Version: Arch-Update 4.7.2\n"
 "Report-Msgid-Bugs-To: https://github.com/Antiz96/arch-update/issues\n"
 "POT-Creation-Date: 2024-03-17 16:22+0100\n"
 "PO-Revision-Date: 2026-07-19 00:00+0000\n"
@@ -19,17 +19,17 @@ msgstr ""
 #: src/lib/alhp_check.sh:14
 #, sh-format
 msgid "Your primary ALHP mirror is out of date!\\n"
-msgstr "Основното ALHP огледало е остаряло!\\n"
+msgstr "Основното ви ALHP огледало е остаряло!\\n"
 
 #: src/lib/alhp_check.sh:20
 #, sh-format
 msgid "The following packages still have pending ALHP builds:"
-msgstr "Следните пакети все още имат чакащи компилации от ALHP:"
+msgstr "Следните пакети все още имат чакащи ALHP компилации:"
 
 #: src/lib/alhp_check.sh:23
 #, sh-format
 msgid "Error during ALHP check:"
-msgstr "Грешка при проверка на ALHP:"
+msgstr "Грешка по време на проверката на ALHP:"
 
 #: src/lib/check.sh:10
 #, sh-format
@@ -40,22 +40,22 @@ msgstr "Автоматичните проверки за актуализаци�
 #, sh-format
 msgid "Unable to retrieve Packages updates (request timeout)\\n"
 msgstr ""
-"Не може да бъдат извлечени актуализациите на пакетите (изтичане на заявката)"
+"Неуспешно извличане на актуализациите за пакетите (изтече времето за заявка)"
 "\\n"
 
 #: src/lib/check_updates.sh:34
 #, sh-format
 msgid "Unable to retrieve AUR Packages updates (request timeout)\\n"
 msgstr ""
-"Не може да бъдат извлечени актуализациите на AUR пакетите (изтичане на "
-"заявката)\\n"
+"Неуспешно извличане на актуализациите за AUR пакетите (изтече времето за "
+"заявка)\\n"
 
 #: src/lib/check_updates.sh:48
 #, sh-format
 msgid "Unable to retrieve Flatpak packages updates (request timeout)\\n"
 msgstr ""
-"Не може да бъдат извлечени актуализациите на Flatpak пакетите (изтичане на "
-"заявката)\\n"
+"Неуспешно извличане на актуализациите за Flatpak пакетите (изтече времето за "
+"заявка)\\n"
 
 #: src/lib/common.sh:96
 #, sh-format
@@ -70,12 +70,12 @@ msgstr "ГРЕШКА"
 #: src/lib/common.sh:107
 #, sh-format
 msgid "Press \"enter\" to continue "
-msgstr "Натиснете \"enter\" за продължаване "
+msgstr "Натиснете \"enter\", за да продължите "
 
 #: src/lib/common.sh:113
 #, sh-format
 msgid "Press \"enter\" to quit "
-msgstr "Натиснете \"enter\" за изход "
+msgstr "Натиснете \"enter\", за да излезете "
 
 #: src/lib/common.sh:134
 #, sh-format
@@ -83,16 +83,15 @@ msgid ""
 "The ${aur_helper} AUR helper set for AUR packages support in the "
 "${name}.conf configuration file is not found\\n"
 msgstr ""
-"Инструментът за AUR ${aur_helper}, зададен за поддръжка на AUR пакети в "
-"конфигурационния файл ${name}.conf, не е намерен\\n"
+"Зададеният в конфигурационния файл ${name}.conf AUR помощник ${aur_helper} "
+"за поддръжка на AUR пакети не е намерен\\n"
 
 #: src/lib/common.sh:175
 #, sh-format
 msgid ""
 "A privilege elevation command is required (sudo, sudo-rs, doas or run0)\\n"
 msgstr ""
-"Необходима е команда за повишаване на привилегии (sudo, sudo-rs, doas или "
-"run0)\\n"
+"Изисква се команда за повишаване на права (sudo, sudo-rs, doas или run0)\\n"
 
 #: src/lib/common.sh:180
 #, sh-format
@@ -100,8 +99,8 @@ msgid ""
 "The ${su_cmd} command set for privilege escalation in the ${name}.conf "
 "configuration file is not found\\n"
 msgstr ""
-"Командата ${su_cmd}, зададена за повишаване на привилегии в конфигурационния "
-"файл ${name}.conf, не е намерена\\n"
+"Зададената в конфигурационния файл ${name}.conf команда ${su_cmd} за "
+"повишаване на права не е намерена\\n"
 
 #: src/lib/common.sh:192
 #, sh-format
@@ -109,8 +108,8 @@ msgid ""
 "The ${diff_prog} editor set for visualizing / editing differences of pacnew "
 "files in the ${name}.conf configuration file is not found\\n"
 msgstr ""
-"Редакторът ${diff_prog}, зададен за преглед/редактиране на разликите в "
-"pacnew файловете в конфигурационния файл ${name}.conf, не е намерен\\n"
+"Зададеният в конфигурационния файл ${name}.conf редактор ${diff_prog} за "
+"визуализиране/редактиране на разликите в pacnew файловете не е намерен\\n"
 
 #: src/lib/edit-config.sh:9 src/lib/show-config.sh:9
 #, sh-format
@@ -127,8 +126,8 @@ msgid ""
 "Unable to determine the editor to use\\nThe \"EDITOR\" environment variable "
 "is not set and \"nano\" (fallback option) is not installed"
 msgstr ""
-"Не може да се определи редактор за използване\\nПроменливата на средата "
-"\"EDITOR\" не е зададена и \"nano\" (резервен вариант) не е инсталиран"
+"Не може да се определи редакторът за използване\\nПроменливата на средата "
+"\"EDITOR\" не е зададена и \"nano\" (резервна опция) не е инсталиран"
 
 #: src/lib/flatpak_unused_packages.sh:10
 #, sh-format
@@ -164,7 +163,7 @@ msgstr "y"
 #: src/lib/flatpak_unused_packages.sh:23
 #, sh-format
 msgid "Removing Flatpak Unused Packages..."
-msgstr "Премахване на неизползваните Flatpak пакети..."
+msgstr "Премахване на неизползвани Flatpak пакети..."
 
 #: src/lib/flatpak_unused_packages.sh:27 src/lib/orphan_packages.sh:28
 #: src/lib/packages_cache.sh:49 src/lib/packages_cache.sh:59
@@ -174,38 +173,39 @@ msgid ""
 "An error has occurred during the removal process\\nThe removal has been "
 "aborted\\n"
 msgstr ""
-"Възникна грешка при процеса на премахване\\nПремахването е прекратено\\n"
+"Възникна грешка по време на процеса на премахване\\nПремахването беше "
+"прекъснато\\n"
 
 #: src/lib/flatpak_unused_packages.sh:30 src/lib/orphan_packages.sh:31
 #, sh-format
 msgid "The removal has been applied\\n"
-msgstr "Премахването е извършено\\n"
+msgstr "Премахването беше приложено\\n"
 
 #: src/lib/flatpak_unused_packages.sh:35 src/lib/orphan_packages.sh:37
 #: src/lib/packages_cache.sh:86
 #, sh-format
 msgid "The removal hasn't been applied\\n"
-msgstr "Премахването не е извършено\\n"
+msgstr "Премахването не беше приложено\\n"
 
 #: src/lib/flatpak_unused_packages.sh:39
 #, sh-format
 msgid "No Flatpak unused package found\\n"
-msgstr "Няма намерени неизползвани Flatpak пакети\\n"
+msgstr "Не е намерен неизползван Flatpak пакет\\n"
 
 #: src/lib/full_upgrade.sh:14
 #, sh-format
 msgid "There's already a running instance of ${_name}\\n"
-msgstr "Вече има работеща инстанция на ${_name}\\n"
+msgstr "Вече има работещ екземпляр на ${_name}\\n"
 
 #: src/lib/full_upgrade.sh:15
 #, sh-format
 msgid "Proceed anyway? [y/N]"
-msgstr ""
+msgstr "Да продължи ли въпреки това? [y/N]"
 
 #: src/lib/full_upgrade.sh:24
 #, sh-format
 msgid "The execution has been aborted\\n"
-msgstr ""
+msgstr "Изпълнението беше прекъснато\\n"
 
 #: src/lib/gen-config.sh:19
 #, sh-format
@@ -219,12 +219,12 @@ msgid ""
 "before generating a new one (or use --force to overwrite it)"
 msgstr ""
 "Конфигурационният файл '${config_file}' вече съществува\\nМоля, премахнете "
-"го преди да генерирате нов (или използвайте --force за да го презапишете)"
+"го преди да генерирате нов (или използвайте --force, за да го презапишете)"
 
 #: src/lib/gen-config.sh:30
 #, sh-format
 msgid "The '${config_file}' configuration file has been generated"
-msgstr "Конфигурационният файл '${config_file}' е генериран"
+msgstr "Конфигурационният файл '${config_file}' беше генериран"
 
 #: src/lib/help.sh:8
 #, sh-format
@@ -232,13 +232,13 @@ msgid ""
 "An interactive update notifier & applier for Arch Linux that assists you "
 "with important pre / post update tasks."
 msgstr ""
-"Интерактивен нотификатор и инструмент за актуализиране на Arch Linux, който "
-"ви помага с важни задачи преди и след актуализация."
+"Интерактивно известие и приложение за актуализации за Arch Linux, което ви "
+"помага с важни задачи преди и след актуализация."
 
 #: src/lib/help.sh:10
 #, sh-format
 msgid "Run ${name} to perform the main 'update' function:"
-msgstr "Изпълнете ${name} за да извършите основната функция 'актуализация':"
+msgstr "Стартирайте ${name}, за да изпълните основната функция 'update':"
 
 #: src/lib/help.sh:11
 #, sh-format
@@ -246,8 +246,8 @@ msgid ""
 "Display the list of packages available for update, then ask for the user's "
 "confirmation to proceed with the installation."
 msgstr ""
-"Показва списък с пакети, налични за актуализация, след което пита "
-"потребителя за потвърждение преди инсталация."
+"Показва списъка с пакети, налични за актуализация, и след това иска "
+"потвърждение от потребителя, за да продължи с инсталирането."
 
 #: src/lib/help.sh:12
 #, sh-format
@@ -265,10 +265,10 @@ msgid ""
 "pacnew & pacsave files, pending kernel update as well as services requiring "
 "a post upgrade restart and, if there are, offers to process them."
 msgstr ""
-"След актуализацията проверява за изоставени и неизползвани пакети, стари "
+"След актуализацията проверява за осиротели и неизползвани пакети, стари "
 "кеширани пакети, pacnew и pacsave файлове, чакаща актуализация на ядрото, "
-"както и услуги, изискващи рестартиране след обновяване, и ако има такива, "
-"предлага да ги обработи."
+"както и услуги, които изискват рестартиране след обновяването, и ако има "
+"такива, предлага да ги обработи."
 
 #: src/lib/help.sh:15
 #, sh-format
@@ -276,7 +276,7 @@ msgid "Options:"
 msgstr "Опции:"
 
 #: src/lib/help.sh:16
-#, fuzzy, sh-format
+#, sh-format
 msgid ""
 "  -c, --check       Check for available updates, change the systray icon and "
 "send a desktop notification containing the number of available updates (if "
@@ -284,18 +284,20 @@ msgid ""
 "the '--enable' argument to enable automated update checks."
 msgstr ""
 "  -c, --check       Проверява за налични актуализации, променя иконата в "
-"системния трей и изпраща настолно известие с броя на наличните актуализации "
-"(ако има нови спрямо последната проверка)"
+"системната област и изпраща известие на работния плот с броя на наличните "
+"актуализации (ако има нови налични актуализации спрямо последната проверка). "
+"По желание добавете аргумента '--enable', за да включите автоматичните "
+"проверки за актуализации."
 
 #: src/lib/help.sh:17
 #, sh-format
 msgid "  -l, --list        Display the list of pending updates"
-msgstr "  -l, --list        Показва списък с чакащи актуализации"
+msgstr "  -l, --list        Показва списъка с чакащи актуализации"
 
 #: src/lib/help.sh:18
 #, sh-format
 msgid "  -d, --devel       Include AUR development packages updates"
-msgstr "  -d, --devel       Включва актуализации на развойни AUR пакети"
+msgstr "  -d, --devel       Включва актуализации на AUR пакети за разработка"
 
 #: src/lib/help.sh:19
 #, sh-format
@@ -303,20 +305,20 @@ msgid ""
 "  -n, --news [Num]  Display latest Arch news, you can optionally specify the "
 "number of Arch news to display with '--news [Num]' (e.g. '--news 10')"
 msgstr ""
-"  -n, --news [Num]  Показва последните новини на Arch, можете по желание да "
-"укажете брой новини за показване с '--news [Num]' (напр. '--news 10')"
+"  -n, --news [Num]  Показва последните новини на Arch; по желание можете да "
+"зададете броя новини за показване с '--news [Num]' (напр. '--news 10')"
 
 #: src/lib/help.sh:20
 #, sh-format
 msgid "  -s, --services    Check for services requiring a post upgrade restart"
 msgstr ""
-"  -s, --services    Проверява за услуги, изискващи рестартиране след "
+"  -s, --services    Проверява за услуги, които изискват рестартиране след "
 "обновяване"
 
 #: src/lib/help.sh:21
 #, sh-format
 msgid "  -D, --debug       Display debug traces"
-msgstr "  -D, --debug       Показва проследяване за отстраняване на грешки"
+msgstr "  -D, --debug       Показва debug трасировка"
 
 #: src/lib/help.sh:22
 #, sh-format
@@ -325,9 +327,9 @@ msgid ""
 "configuration file, you can optionally pass the '--force' argument to "
 "overwrite any existing '${name}.conf' configuration file"
 msgstr ""
-"  --gen-config      Генерира стандартен/примерен конфигурационен файл "
-"'${name}.conf', по желание можете да подадете аргумента '--force' за "
-"презаписване на съществуващ файл '${name}.conf'"
+"  --gen-config      Генерира конфигурационен файл '${name}.conf' по "
+"подразбиране/пример; по желание можете да подадете аргумента '--force', за "
+"да презапишете съществуващ конфигурационен файл '${name}.conf'"
 
 #: src/lib/help.sh:23
 #, sh-format
@@ -335,7 +337,7 @@ msgid ""
 "  --show-config     Display the '${name}.conf' configuration file currently "
 "used (if it exists)"
 msgstr ""
-"  --show-config     Показва текущо използвания конфигурационен файл "
+"  --show-config     Показва използвания в момента конфигурационен файл "
 "'${name}.conf' (ако съществува)"
 
 #: src/lib/help.sh:24
@@ -344,7 +346,7 @@ msgid ""
 "  --edit-config     Edit the '${name}.conf' configuration file currently "
 "used (if it exists)"
 msgstr ""
-"  --edit-config     Редактира текущо използвания конфигурационен файл "
+"  --edit-config     Редактира използвания в момента конфигурационен файл "
 "'${name}.conf' (ако съществува)"
 
 #: src/lib/help.sh:25
@@ -353,8 +355,8 @@ msgid ""
 "  --tray            Launch the ${_name} systray applet, you can optionally "
 "add the '--enable' argument to start it automatically at boot"
 msgstr ""
-"  --tray            Стартира аплета в системния трей ${_name}, по желание "
-"можете да добавите аргумента '--enable' за автоматично стартиране при "
+"  --tray            Стартира аплета ${_name} в системната област; по желание "
+"можете да добавите аргумента '--enable', за да се стартира автоматично при "
 "зареждане"
 
 #: src/lib/help.sh:26
@@ -370,7 +372,7 @@ msgstr "  -V, --version     Показва информация за верси�
 #: src/lib/help.sh:29
 #, sh-format
 msgid "For more information, see the ${name}(1) man page."
-msgstr "За повече информация вижте ръководството ${name}(1)."
+msgstr "За повече информация вижте man страницата ${name}(1)."
 
 #: src/lib/help.sh:30
 #, sh-format
@@ -379,14 +381,13 @@ msgid ""
 "configuration file, see the ${name}.conf(5) man page."
 msgstr ""
 "Някои опции могат да бъдат включени, изключени или променени чрез "
-"конфигурационния файл ${name}.conf, вижте ръководството ${name}.conf(5)."
+"конфигурационния файл ${name}.conf; вижте man страницата ${name}.conf(5)."
 
 #: src/lib/invalid_option.sh:7
-#, fuzzy, sh-format
+#, sh-format
 msgid "Invalid option: ${option}\\nTry '${name} --help' for more information"
 msgstr ""
-"${name}: невалидна опция -- '${option}'\\nОпитайте '${name} --help' за "
-"повече информация"
+"Невалидна опция: ${option}\\nОпитайте '${name} --help' за повече информация"
 
 #: src/lib/kernel_reboot.sh:10
 #, sh-format
@@ -394,8 +395,8 @@ msgid ""
 "Reboot required:\\nThere's a pending kernel update on your system requiring "
 "a reboot to be applied\\n"
 msgstr ""
-"Необходимо е рестартиране:\\nИма чакаща актуализация на ядрото, която "
-"изисква рестартиране за прилагане\\n"
+"Изисква се рестартиране:\\nНа вашата система има чакаща актуализация на "
+"ядрото, която изисква рестартиране, за да бъде приложена\\n"
 
 #: src/lib/kernel_reboot.sh:11
 #, sh-format
@@ -413,7 +414,8 @@ msgid ""
 "An error has occurred during the reboot process\\nThe reboot has been "
 "aborted\\n"
 msgstr ""
-"Възникна грешка при процеса на рестартиране\\nРестартирането е прекратено\\n"
+"Възникна грешка по време на процеса на рестартиране\\nРестартирането беше "
+"прекъснато\\n"
 
 #: src/lib/kernel_reboot.sh:38
 #, sh-format
@@ -421,18 +423,18 @@ msgid ""
 "The reboot hasn't been performed\\nPlease, consider rebooting to finalize "
 "the pending kernel update\\n"
 msgstr ""
-"Рестартирането не е извършено\\nМоля, обмислете рестартиране за да завършите "
-"чакащата актуализация на ядрото\\n"
+"Рестартирането не беше извършено\\nМоля, обмислете да рестартирате, за да "
+"финализирате чакащата актуализация на ядрото\\n"
 
 #: src/lib/kernel_reboot.sh:42
 #, sh-format
 msgid "No pending kernel update found\\n"
-msgstr "Няма намерена чакаща актуализация на ядрото\\n"
+msgstr "Не е намерена чакаща актуализация на ядрото\\n"
 
 #: src/lib/list_news.sh:7
 #, sh-format
 msgid "Looking for recent Arch News..."
-msgstr "Търсене на последни новини от Arch..."
+msgstr "Търсене на последните новини на Arch..."
 
 #: src/lib/list_news.sh:13
 #, sh-format
@@ -441,19 +443,19 @@ msgid ""
 "\\nPlease, look for any recent news at https://archlinux.org before updating "
 "your system"
 msgstr ""
-"Не може да бъдат извлечени последните новини от Arch (грешка при HTTP "
-"отговор или изтичане на заявката)\\nМоля, проверете за новини на https://"
-"archlinux.org преди да актуализирате системата"
+"Неуспешно извличане на последните новини на Arch (HTTP отговор с грешка или "
+"изтече времето за заявка)\\nМоля, проверете за скорошни новини на https://"
+"archlinux.org преди да актуализирате системата си"
 
 #: src/lib/list_news.sh:23
 #, sh-format
 msgid "No recent Arch News found"
-msgstr "Няма намерени последни новини от Arch"
+msgstr "Не са намерени последни новини на Arch"
 
 #: src/lib/list_news.sh:37
 #, sh-format
 msgid "Arch News:"
-msgstr "Новини от Arch:"
+msgstr "Новини на Arch:"
 
 #: src/lib/list_news.sh:42
 #, sh-format
@@ -466,8 +468,8 @@ msgid ""
 "Select the news to read (e.g. 1 3 5), select 0 to read them all or press "
 "\"enter\" to quit:"
 msgstr ""
-"Изберете новини за прочитане (напр. 1 3 5), изберете 0 за всички или "
-"натиснете \"enter\" за изход:"
+"Изберете новините за четене (напр. 1 3 5), изберете 0, за да прочетете "
+"всички, или натиснете \"enter\", за да излезете:"
 
 #: src/lib/list_news.sh:57
 #, sh-format
@@ -475,13 +477,13 @@ msgid ""
 "Select the news to read (e.g. 1 3 5), select 0 to read them all or press "
 "\"enter\" to proceed with update:"
 msgstr ""
-"Изберете новини за прочитане (напр. 1 3 5), изберете 0 за всички или "
-"натиснете \"enter\" за да продължите с актуализацията:"
+"Изберете новините за четене (напр. 1 3 5), изберете 0, за да прочетете "
+"всички, или натиснете \"enter\", за да продължите с актуализацията:"
 
 #: src/lib/list_news.sh:85 src/lib/restart_services.sh:39
 #, sh-format
 msgid "Invalid input"
-msgstr ""
+msgstr "Невалиден вход"
 
 #: src/lib/list_news.sh:103
 #, sh-format
@@ -490,9 +492,9 @@ msgid ""
 "timeout)\\nPlease, read the selected Arch News at ${news_url} before "
 "updating your system"
 msgstr ""
-"Не може да бъдат извлечени избраните новини от Arch (грешка при HTTP отговор "
-"или изтичане на заявката)\\nМоля, прочетете избраните новини на ${news_url} "
-"преди да актуализирате системата"
+"Неуспешно извличане на избраните новини на Arch (HTTP отговор с грешка или "
+"изтече времето за заявка)\\nМоля, прочетете избраните новини на Arch на "
+"${news_url} преди да актуализирате системата си"
 
 #: src/lib/list_news.sh:108
 #, sh-format
@@ -542,18 +544,18 @@ msgstr "Няма налични актуализации\\n"
 #: src/lib/list_packages.sh:93
 #, sh-format
 msgid "Proceed with update? [Y/n]"
-msgstr "Продължаване с актуализацията? [Y/n]"
+msgstr "Да продължи ли с актуализацията? [Y/n]"
 
 #: src/lib/list_packages.sh:104
 #, sh-format
 msgid "The update has been aborted\\n"
-msgstr "Актуализацията е прекратена\\n"
+msgstr "Актуализацията беше прекъсната\\n"
 
 #: src/lib/notification.sh:16 src/lib/notification.sh:19
 #: src/tray/src/tray.rs:76 src/tray/src/tray.rs:125
 #, sh-format
 msgid "1 update available"
-msgstr "1 налична актуализация"
+msgstr "Налична е 1 актуализация"
 
 #: src/lib/notification.sh:16 src/lib/notification.sh:19
 #: src/lib/notification.sh:23 src/lib/notification.sh:25
@@ -566,22 +568,22 @@ msgstr "Стартиране на Cachy-Update"
 #: src/lib/notification.sh:23 src/lib/notification.sh:25
 #, sh-format
 msgid "Close"
-msgstr "Затваряне"
+msgstr "Затвори"
 
 #: src/lib/notification.sh:23 src/lib/notification.sh:25
 #, sh-format
 msgid "${update_number} updates available"
-msgstr "${update_number} налични актуализации"
+msgstr "Налични са ${update_number} актуализации"
 
 #: src/lib/notification.sh:41
 #, sh-format
 msgid "${_name} desktop file not found"
-msgstr "Файлът с десктоп запис за ${_name} не е намерен"
+msgstr "desktop файлът на ${_name} не е намерен"
 
 #: src/lib/orphan_packages.sh:10
 #, sh-format
 msgid "Orphan Packages:"
-msgstr "Изоставени пакети:"
+msgstr "Осиротели пакети:"
 
 #: src/lib/orphan_packages.sh:14
 #, sh-format
@@ -589,7 +591,7 @@ msgid ""
 "Would you like to remove this orphan package (and its potential "
 "dependencies) now? [y/N]"
 msgstr ""
-"Желаете ли да премахнете този изоставен пакет (и възможните му зависимости) "
+"Желаете ли да премахнете този осиротял пакет (и възможните му зависимости) "
 "сега? [y/N]"
 
 #: src/lib/orphan_packages.sh:16
@@ -598,18 +600,18 @@ msgid ""
 "Would you like to remove these orphan packages (and their potential "
 "dependencies) now? [y/N]"
 msgstr ""
-"Желаете ли да премахнете тези изоставени пакети (и възможните им "
-"зависимости) сега? [y/N]"
+"Желаете ли да премахнете тези осиротели пакети (и възможните им зависимости) "
+"сега? [y/N]"
 
 #: src/lib/orphan_packages.sh:23
 #, sh-format
 msgid "Removing Orphan Packages...\\n"
-msgstr "Премахване на изоставените пакети...\\n"
+msgstr "Премахване на осиротели пакети...\\n"
 
 #: src/lib/orphan_packages.sh:41
 #, sh-format
 msgid "No orphan package found\\n"
-msgstr "Няма намерени изоставени пакети\\n"
+msgstr "Не е намерен осиротял пакет\\n"
 
 #: src/lib/packages_cache.sh:21
 #, sh-format
@@ -622,11 +624,12 @@ msgid "Cached Packages:"
 msgstr "Кеширани пакети:"
 
 #: src/lib/packages_cache.sh:27
-#, fuzzy, sh-format
+#, sh-format
 msgid ""
 "Would you like to remove this old or uninstalled package from the cache now? "
 "[Y/n]"
-msgstr "Желаете ли да ги премахнете от кеша сега? [Y/n]"
+msgstr ""
+"Желаете ли да премахнете този стар или деинсталиран пакет от кеша сега? [Y/n]"
 
 #: src/lib/packages_cache.sh:30
 #, sh-format
@@ -635,26 +638,28 @@ msgid ""
 msgstr "Кеширани пакети:\\nИма стари и/или деинсталирани кеширани пакети\\n"
 
 #: src/lib/packages_cache.sh:36
-#, fuzzy, sh-format
+#, sh-format
 msgid ""
 "Would you like to remove these old and / or uninstalled packages from the "
 "cache now? [Y/n]"
-msgstr "Желаете ли да ги премахнете от кеша сега? [Y/n]"
+msgstr ""
+"Желаете ли да премахнете тези стари и/или деинсталирани пакети от кеша сега? "
+"[Y/n]"
 
 #: src/lib/packages_cache.sh:44 src/lib/packages_cache.sh:65
 #, sh-format
 msgid "Removing old cached packages..."
-msgstr "Премахване на старите кеширани пакети..."
+msgstr "Премахване на стари кеширани пакети..."
 
 #: src/lib/packages_cache.sh:55 src/lib/packages_cache.sh:74
 #, sh-format
 msgid "Removing uninstalled cached packages..."
-msgstr "Премахване на деинсталираните кеширани пакети..."
+msgstr "Премахване на деинсталирани кеширани пакети..."
 
 #: src/lib/packages_cache.sh:90
 #, sh-format
 msgid "No old or uninstalled cached package found\\n"
-msgstr "Няма намерени стари или деинсталирани кеширани пакети\\n"
+msgstr "Не е намерен стар или деинсталиран кеширан пакет\\n"
 
 #: src/lib/pacnew_files.sh:10
 #, sh-format
@@ -674,17 +679,17 @@ msgstr "Желаете ли да обработите тези файлове с
 #: src/lib/pacnew_files.sh:23
 #, sh-format
 msgid "Processing Pacnew Files...\\n"
-msgstr "Обработка на Pacnew файловете...\\n"
+msgstr "Обработване на Pacnew файлове...\\n"
 
 #: src/lib/pacnew_files.sh:28
 #, sh-format
 msgid "The pacnew file(s) processing has been applied\\n"
-msgstr "Обработката на pacnew файла(овете) е извършена\\n"
+msgstr "Обработката на pacnew файловете беше приложена\\n"
 
 #: src/lib/pacnew_files.sh:31
 #, sh-format
 msgid "An error occurred during the pacnew file(s) processing\\n"
-msgstr "Възникна грешка при обработката на pacnew файла(овете)\\n"
+msgstr "Възникна грешка по време на обработката на pacnew файловете\\n"
 
 #: src/lib/pacnew_files.sh:37
 #, sh-format
@@ -692,13 +697,13 @@ msgid ""
 "The pacnew file(s) processing hasn't been applied\\nPlease, consider "
 "processing them promptly\\n"
 msgstr ""
-"Обработката на pacnew файла(овете) не е извършена\\nМоля, обмислете да ги "
+"Обработката на pacnew файловете не беше приложена\\nМоля, обмислете да ги "
 "обработите своевременно\\n"
 
 #: src/lib/pacnew_files.sh:41
 #, sh-format
 msgid "No pacnew file found\\n"
-msgstr "Няма намерени pacnew файлове\\n"
+msgstr "Не е намерен pacnew файл\\n"
 
 #: src/lib/restart_services.sh:13
 #, sh-format
@@ -716,13 +721,14 @@ msgid ""
 "Select the service(s) to restart (e.g. 1 3 5), select 0 to restart them all "
 "or press \"enter\" to continue without restarting the service(s):"
 msgstr ""
-"Изберете услуга(и) за рестартиране (напр. 1 3 5), изберете 0 за всички или "
-"натиснете \"enter\" за да продължите без рестартиране:"
+"Изберете услугата/услугите за рестартиране (напр. 1 3 5), изберете 0, за да "
+"рестартирате всички, или натиснете \"enter\", за да продължите без "
+"рестартиране на услугата/услугите:"
 
 #: src/lib/restart_services.sh:48 src/lib/restart_services.sh:75
 #, sh-format
 msgid "Service(s) restarted successfully\\n"
-msgstr "Услугата(ите) са рестартирани успешно\\n"
+msgstr "Услугата/услугите бяха рестартирани успешно\\n"
 
 #: src/lib/restart_services.sh:51 src/lib/restart_services.sh:78
 #, sh-format
@@ -730,13 +736,13 @@ msgid ""
 "An error has occurred during the service(s) restart\\nPlease, verify the "
 "above service(s) status\\n"
 msgstr ""
-"Възникна грешка при рестартирането на услугата(ите)\\nМоля, проверете "
-"състоянието на горепосочената(ите) услуга(и)\\n"
+"Възникна грешка по време на рестартирането на услугата/услугите\\nМоля, "
+"проверете състоянието на услугите по-горе\\n"
 
 #: src/lib/restart_services.sh:64
 #, sh-format
 msgid "The ${service_selected} service has been successfully restarted"
-msgstr "Услугата ${service_selected} е рестартирана успешно"
+msgstr "Услугата ${service_selected} беше рестартирана успешно"
 
 #: src/lib/restart_services.sh:66
 #, sh-format
@@ -750,19 +756,19 @@ msgid ""
 "The service(s) restart hasn't been performed\\nPlease, consider restarting "
 "services that have been updated to fully apply the upgrade\\n"
 msgstr ""
-"Рестартирането на услугата(ите) не е извършено\\nМоля, обмислете "
-"рестартиране на услуги, които са актуализирани, за да се приложи напълно "
+"Рестартирането на услугата/услугите не беше извършено\\nМоля, обмислете да "
+"рестартирате услугите, които са били обновени, за да приложите напълно "
 "обновяването\\n"
 
 #: src/lib/restart_services.sh:86
 #, sh-format
 msgid "No service requiring a post upgrade restart found\\n"
-msgstr "Няма намерени услуги, изискващи рестартиране след обновяване\\n"
+msgstr "Не е намерена услуга, която изисква рестартиране след обновяване\\n"
 
 #: src/lib/tray.sh:20
 #, sh-format
 msgid "${_name} tray desktop file not found"
-msgstr "Десктоп файлът за аплета в системния трей ${_name} не е намерен"
+msgstr "desktop файлът за трея на ${_name} не е намерен"
 
 #: src/lib/tray.sh:27
 #, sh-format
@@ -775,50 +781,52 @@ msgid ""
 "The '${tray_desktop_file_autostart}' file has been created, the ${_name} "
 "systray applet will be automatically started at boot\\n"
 msgstr ""
-"Файлът '${tray_desktop_file_autostart}' е създаден, аплетът в системния трей "
-"${_name} ще се стартира автоматично при зареждане\\n"
+"Файлът '${tray_desktop_file_autostart}' беше създаден; аплетът ${_name} в "
+"системната област ще се стартира автоматично при зареждане\\n"
 
 #: src/lib/tray.sh:46
 #, sh-format
 msgid "Systray applet binary not found"
-msgstr ""
+msgstr "Изпълнимият файл на аплета в системната област не е намерен"
 
 #: src/lib/tray.sh:62
 #, sh-format
 msgid "There's already a running instance of the ${_name} systray applet"
-msgstr "Вече има работеща инстанция на аплета в системния трей ${_name}"
+msgstr "Вече има работещ екземпляр на аплета ${_name} в системната област"
 
 #: src/lib/tray.sh:66
 #, sh-format
 msgid "Starting the ${_name} systray applet"
-msgstr "Стартиране на аплета в системния трей ${_name}"
+msgstr "Стартиране на аплета ${_name} в системната област"
 
 #: src/lib/update.sh:9
 #, sh-format
 msgid "Updating Packages...\\n"
-msgstr "Актуализиране на пакетите...\\n"
+msgstr "Актуализиране на пакети...\\n"
 
 #: src/lib/update.sh:14 src/lib/update.sh:34 src/lib/update.sh:50
 #, sh-format
 msgid ""
 "An error has occurred during the update process\\nThe update has been "
 "aborted\\n"
-msgstr "Възникна грешка при актуализацията\\nАктуализацията е прекратена\\n"
+msgstr ""
+"Възникна грешка по време на процеса на актуализация\\nАктуализацията беше "
+"прекъсната\\n"
 
 #: src/lib/update.sh:29
 #, sh-format
 msgid "Updating AUR Packages...\\n"
-msgstr "Актуализиране на AUR пакетите...\\n"
+msgstr "Актуализиране на AUR пакети...\\n"
 
 #: src/lib/update.sh:46
 #, sh-format
 msgid "Updating Flatpak Packages...\\n"
-msgstr "Актуализиране на Flatpak пакетите...\\n"
+msgstr "Актуализиране на Flatpak пакети...\\n"
 
 #: src/lib/update.sh:61
 #, sh-format
 msgid "The update has been applied\\n"
-msgstr "Актуализацията е приложена\\n"
+msgstr "Актуализацията беше приложена\\n"
 
 #: src/tray/src/tray_helpers.rs:116
 msgid "Next page"
@@ -827,22 +835,22 @@ msgstr "Следваща страница"
 #: src/tray/src/tray_helpers.rs:261
 #, rust-format
 msgid "{days}d"
-msgstr ""
+msgstr "{days}д"
 
 #: src/tray/src/tray_helpers.rs:264
 #, rust-format
 msgid "{hours}h"
-msgstr ""
+msgstr "{hours}ч"
 
 #: src/tray/src/tray_helpers.rs:267
 #, rust-format
 msgid "{minutes}m"
-msgstr ""
+msgstr "{minutes}м"
 
 #: src/tray/src/tray_helpers.rs:270
 #, rust-format
 msgid "{seconds}s"
-msgstr ""
+msgstr "{seconds}с"
 
 #: src/tray/src/tray.rs:75 src/tray/src/tray.rs:114
 msgid "System is up to date"
@@ -851,7 +859,7 @@ msgstr "Системата е актуална"
 #: src/tray/src/tray.rs:78 src/tray/src/tray.rs:127
 #, rust-format
 msgid "{count} updates available"
-msgstr "{count} налични актуализации"
+msgstr "Налични са {count} актуализации"
 
 #: src/tray/src/tray.rs:150
 #, rust-format
@@ -882,6 +890,10 @@ msgstr "Последна проверка преди {last_check}"
 #, rust-format
 msgid "Next check in {next_check}"
 msgstr "Следваща проверка след {next_check}"
+
+#: src/tray/src/tray.rs:250
+msgid "Run Arch-Update"
+msgstr "Стартирайте Arch-Update"
 
 #: src/tray/src/tray.rs:258
 msgid "Check for updates"

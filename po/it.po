@@ -6,7 +6,7 @@
 # AUTHOR <EMAIL@ADDRESS>, YEAR
 msgid ""
 msgstr ""
-"Project-Id-Version: Arch-Update 4.7.1\n"
+"Project-Id-Version: Arch-Update 4.7.2\n"
 "Report-Msgid-Bugs-To: https://github.com/Antiz96/arch-update/issues\n"
 "POT-Creation-Date: 2024-03-17 16:22+0100\n"
 "PO-Revision-Date: 2026-09-17 20:11+0200\n"
@@ -394,11 +394,11 @@ msgstr ""
 "il file di configurazione ${name}.conf, vedere la man page ${name}.conf(5)"
 
 #: src/lib/invalid_option.sh:7
-#, fuzzy, sh-format
+#, sh-format
 msgid "Invalid option: ${option}\\nTry '${name} --help' for more information"
 msgstr ""
-"${name}: opzione non valida -- '${option}'\\nEseguire '${name} --help' per "
-"ulteriori informazioni"
+"Opzione non valida: ${option}\\nEseguire '${name} --help' per ulteriori "
+"informazioni"
 
 #: src/lib/kernel_reboot.sh:10
 #, sh-format
@@ -638,11 +638,13 @@ msgid "Cached Packages:"
 msgstr "Pacchetti in cache:"
 
 #: src/lib/packages_cache.sh:27
-#, fuzzy, sh-format
+#, sh-format
 msgid ""
 "Would you like to remove this old or uninstalled package from the cache now? "
 "[Y/n]"
-msgstr "Si desidera rimuoverli dalla cache adesso? [S/n]"
+msgstr ""
+"Si desidera rimuovere ora dalla cache questo pacchetto obsoleto o "
+"disinstallato? [S/n]"
 
 #: src/lib/packages_cache.sh:30
 #, sh-format
@@ -653,11 +655,13 @@ msgstr ""
 "disinstallati\\n"
 
 #: src/lib/packages_cache.sh:36
-#, fuzzy, sh-format
+#, sh-format
 msgid ""
 "Would you like to remove these old and / or uninstalled packages from the "
 "cache now? [Y/n]"
-msgstr "Si desidera rimuoverli dalla cache adesso? [S/n]"
+msgstr ""
+"Si desidera rimuovere ora dalla cache questi pacchetti obsoleti o "
+"disinstallati? [S/n]"
 
 #: src/lib/packages_cache.sh:44 src/lib/packages_cache.sh:65
 #, sh-format
@@ -805,7 +809,7 @@ msgstr ""
 #: src/lib/tray.sh:46
 #, sh-format
 msgid "Systray applet binary not found"
-msgstr ""
+msgstr "Eseguibile dell'applet del vassoio di sistema non trovato"
 
 #: src/lib/tray.sh:62
 #, sh-format
