@@ -559,9 +559,9 @@ dependencies = [
 
 [[package]]
 name = "ksni"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9099ded0b0743cfa2f5a3ac0794528a51f0f22fb340b74e0c1df2e33202c76e0"
+checksum = "1aff90128a6e1d5ccfe229c044ea654cd39abd8823f72efbc38dab44cbe129eb"
 dependencies = [
  "crossbeam-queue",
  "futures-util",
